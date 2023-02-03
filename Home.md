@@ -4,4 +4,4 @@
 | Name | CCID | GitHub Username
 | ---- | ---- | ---------------
 | John Mabanta | mabanta | jmmabanta 
-
+| William Qi| wqi3 | WillQizza
