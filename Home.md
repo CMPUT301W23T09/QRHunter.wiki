@@ -1,6 +1,4 @@
-# Welcome to the QRHunter wiki!
-
-## Members
+# Members
 | Name | CCID | GitHub Username
 | ---- | ---- | ---------------
 | John Mabanta | mabanta | jmmabanta 
@@ -10,6 +8,6 @@
 | Frances Igwe| figwe | FrancesIgwe
 | Jordan La | jpla | JordanLa12
 
-## Project Part 2 Deliverables
+# Project Part 2 Deliverables
 - [Product Backlog](https://github.com/orgs/CMPUT301W23T09/projects/1/views/2)
 - [CRC Cards](https://github.com/CMPUT301W23T09/QRHunter/wiki/CRC-Cards)
