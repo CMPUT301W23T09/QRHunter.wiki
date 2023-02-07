@@ -1,7 +1,4 @@
-# QRHunter - CRC Cards
----
-
-## Player
+# Player
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Keep a collection of QR codes | QRCode |
@@ -9,7 +6,7 @@
 | Take QR code photos | Photo |
 | Leave comments on QR codes | Comment |
 
-## QRCode
+# QRCode
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Placeholder | Placeholder
