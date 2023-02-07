@@ -11,4 +11,4 @@
 | Jordan La | jpla | JordanLa12
 
 ## Project Part 2 Deliverables
-- [CRC Cards](CRC Cards)
+- [CRC Cards](https://github.com/CMPUT301W23T09/QRHunter/wiki/CRC-Cards)
