@@ -1,0 +1,20 @@
+# Project Part 2
+### Andy
+- UI Mockups for the social screen
+
+### Frances
+- Placeholder
+
+### Irene
+- Placeholder
+
+### Jordan
+- Placeholder
+
+### John
+- UI Mockups for landing (login), home, user profile, and selected QR code screens.
+- Storyboarded initial launch of app for first-time and existing users.
+
+### William
+- Assigning risk level and story points to user stories
+- Developing product backlog
