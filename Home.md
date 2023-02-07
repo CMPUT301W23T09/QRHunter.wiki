@@ -11,3 +11,4 @@
 | Jordan La | jpla | JordanLa12
 
 ## Project Part 2 Deliverables
+- [CRC Cards](CRC Cards)
