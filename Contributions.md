@@ -6,7 +6,7 @@
 - Placeholder
 
 ### Irene
-- Developing the product backlog
+- Developing the product backlog acceptance criterias
 
 ### Jordan
 - Placeholder
@@ -17,4 +17,4 @@
 
 ### William
 - Assigning risk level and story points to user stories
-- Developing product backlog
+- Developing product backlog acceptance criterias
