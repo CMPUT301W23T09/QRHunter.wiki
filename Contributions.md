@@ -6,7 +6,7 @@
 - Placeholder
 
 ### Irene
-- Placeholder
+- Developing the product backlog
 
 ### Jordan
 - Placeholder
