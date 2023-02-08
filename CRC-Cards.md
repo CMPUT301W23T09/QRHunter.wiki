@@ -10,3 +10,28 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Placeholder | Placeholder
+
+# Photo
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Placeholder
+
+# Location
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Placeholder
+
+# Camera
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Placeholder
+
+# Map
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Placeholder
+
+# Leaderboard
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Placeholder
