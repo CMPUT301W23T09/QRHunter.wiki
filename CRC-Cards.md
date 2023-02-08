@@ -21,7 +21,7 @@
 | ---------------- | ------------- |
 | Placeholder | Placeholder
 
-# Camera
+# Scanner
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Placeholder | Placeholder
