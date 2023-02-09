@@ -20,7 +20,7 @@
 # Location
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Display codes in the area | Placeholder
+| Placeholder | Placeholder
 
 # Scanner
 | Responsibilities | Collaborators |
@@ -32,6 +32,7 @@
 | ---------------- | ------------- |
 | Display local map | Location
 | Display nearby QR codes | QRCode
+| Display user's location relative to local map |
 
 # Leaderboard
 | Responsibilities | Collaborators |
@@ -39,4 +40,10 @@
 | Show top scoring induvidual codes | QRCode
 | Show top scoring players by total points | Player
 | Show top scoring playesr by number of codes |
+| Show induvidual place for each category |
 | Ranks players | 
+
+# Comment
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Placeholder | Player | 
