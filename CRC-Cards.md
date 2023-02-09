@@ -37,10 +37,10 @@
 # Leaderboard
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Show top scoring induvidual codes | QRCode
+| Show top scoring individual codes | QRCode
 | Show top scoring players by total points | Player
-| Show top scoring playesr by number of codes |
-| Show induvidual place for each category |
+| Show top scoring players by number of codes |
+| Show individual place for each category |
 | Ranks players | 
 
 # Comment
