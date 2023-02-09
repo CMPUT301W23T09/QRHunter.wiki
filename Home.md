@@ -11,3 +11,4 @@
 # Project Part 2 Deliverables
 - [Product Backlog](https://github.com/orgs/CMPUT301W23T09/projects/1/views/2)
 - [CRC Cards](https://github.com/CMPUT301W23T09/QRHunter/wiki/CRC-Cards)
+- [UI Mockups](https://github.com/CMPUT301W23T09/QRHunter/wiki/UI-Mockups)
