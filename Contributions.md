@@ -5,7 +5,7 @@
 - Developing the product backlog acceptance criterias
 
 ### Frances
-- Placeholder
+- UI Mockups for Maps
 
 ### Irene
 - Developing the product backlog acceptance criterias
