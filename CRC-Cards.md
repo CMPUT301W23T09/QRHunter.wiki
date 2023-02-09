@@ -37,6 +37,6 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Show top scoring induvidual codes | QRCode
-| Show top scoring players by total points |
+| Show top scoring players by total points | Player
 | Show top scoring playesr by number of codes |
-| Ranks players | Player
+| Ranks players | 
