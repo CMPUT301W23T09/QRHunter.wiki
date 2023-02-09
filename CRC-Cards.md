@@ -20,7 +20,7 @@
 # Location
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Placeholder | Placeholder
+| Display codes in the area | Placeholder
 
 # Scanner
 | Responsibilities | Collaborators |
