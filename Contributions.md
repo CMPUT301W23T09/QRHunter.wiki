@@ -15,6 +15,7 @@
 ### John
 - UI Mockups for landing (login), home, user profile, and selected QR code screens.
 - Storyboarded initial launch of app for first-time and existing users.
+- Wiki Organization
 
 ### William
 - Assigning risk level and story points to user stories
