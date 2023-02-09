@@ -1,2 +1,2 @@
 # WARNING! THIS IS STILL A DRAFT
-![QRHunter - Mockups and Storyboard](https://user-images.githubusercontent.com/57468332/217695079-670469fe-49bc-47cd-8a07-e35d2ab6b9d6.png)
+<img width="2426" alt="QRHunter - Mockups and Storyboard" src="https://user-images.githubusercontent.com/57468332/217716386-ffed7a13-c886-4df5-8ba1-a8650c4b054f.png">
