@@ -25,14 +25,16 @@
 # Scanner
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Placeholder | Placeholder
+| Scan code  | QRCode
 
 # Map
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Placeholder | Placeholder
+| Display local map | Location
+| Display nearby QR codes | QRCode
 
 # Leaderboard
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Placeholder | Placeholder
+| Show top scoring codes | QRCode
+| Ranks players | Player
