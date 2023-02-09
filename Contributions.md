@@ -9,6 +9,7 @@
 ### Irene
 - Developing the product backlog acceptance criterias
 - CRC Cards
+- Determining which tasks must be completed by the halfway checkpoint
 
 ### Jordan
 - Placeholder
