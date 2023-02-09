@@ -21,3 +21,4 @@
 ### William
 - Assigning risk level and story points to user stories
 - Developing product backlog acceptance criterias
+- Project Management
