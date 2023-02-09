@@ -14,7 +14,8 @@
 # Photo
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Placeholder | Placeholder
+| Store image of QR code | QRCode
+| Store image with QR code location | Location
 
 # Location
 | Responsibilities | Collaborators |
