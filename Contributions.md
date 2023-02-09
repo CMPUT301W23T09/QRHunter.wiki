@@ -8,6 +8,7 @@
 
 ### Irene
 - Developing the product backlog acceptance criterias
+- CRC Cards
 
 ### Jordan
 - Placeholder
