@@ -13,7 +13,7 @@
 | Stores location of QR code | Location |
 | Stores photo of QR code | Photo |
 | Stores the hash value of the QR code | Comment |
-| Stores the name of the QR code |  |
+| Stores the name of the QR code | Player |
 | Stores the visual representation of the QR code |  |
 | Stores the score of the QR code |  |
 | Stores comment on QR code |  |
@@ -51,7 +51,7 @@
 | Gets current values of each QR code | QRCodeDatabase |
 | Notifies the database to remove a QR code from user account | QRCodeActivity |
 | Updates values of stored in QRCode class | QRCodeListActivity |
-| Notifies the database about updates to the values of a QR code |  |
+| Notifies the database about updates to the values of a QR code | Player |
 | Sorts the QR codes that the user has scanned in ascending/descending order |  |
 | Notifies QRCodeListActivity to display the list of QR codes |  | 
 
