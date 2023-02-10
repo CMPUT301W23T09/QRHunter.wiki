@@ -12,10 +12,15 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 \* denotes notetaker
 
 ## Discussion Points
-- Placeholder
+- CRC Cards should incorporate MVC methodology
+- CRC Entity Cards should only CONTAIN info, they should not handle anything else. 
+- Ensure that all possible paths are listed on the storyboard. EVERY SINGLE ONE.
 
 ## Goals
-- [ ] Placeholder
+- [ ] Complete CRC cards by Monday
+- [ ] Complete Storyboard by Monday
+- [ ] Ensure all requirements are met
 
 ## Questions
-- Placeholder
+> Q: How is the usage of Github marked?
+> A: Via meeting minutes/commits
