@@ -15,11 +15,12 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - CRC Cards should incorporate MVC methodology
 - CRC Entity Cards should only CONTAIN info, they should not handle anything else. 
 - Ensure that all possible paths are listed on the storyboard. EVERY SINGLE ONE.
+- Set up more time for our meetings
 
 ## Goals
 - [ ] Complete CRC cards by Monday
 - [ ] Complete Storyboard by Monday
-- [ ] Ensure all requirements are met
+- [ ] Review work to ensure all requirements are met
 - [ ] Plan out how to work on the next deliverable
 
 ## Questions
