@@ -20,6 +20,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - [ ] Complete CRC cards by Monday
 - [ ] Complete Storyboard by Monday
 - [ ] Ensure all requirements are met
+- [ ] Plan out how to work on the next deliverable
 
 ## Questions
 > Q: How is the usage of Github marked?
