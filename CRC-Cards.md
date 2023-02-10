@@ -5,7 +5,19 @@
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
 
-# Player
+#QRCode
+
+##QRCode
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores location of QR code | Location |
+| Stores photo of QR code | Photo |
+| Stores the hash value of the QR code |  |
+| Stores the score of the QR code |  |
+| Stores comments on QR code | Comment |
+
+# Old CRC cards (delete later)
+## Player
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a collection of QR codes the player has scanned | QRCode |
@@ -13,7 +25,7 @@
 | Take QR code photos | Photo |
 | Leave comments on QR codes | Comment |
 
-# QRCode
+## QRCode
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Able to be scanned by QR code scanner | Scanner |
@@ -21,13 +33,13 @@
 | ---------------- | Leaderboard |
 | Placeholder | Placeholder
 
-# Photo
+## Photo
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Store image of QR code | QRCode
 | Store image with QR code location | Location
 
-# Location
+## Location
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Determines the position of the player | Map |
@@ -35,19 +47,19 @@
 | ---------------- | QR Code |
 | Placeholder | Placeholder
 
-# Scanner
+## Scanner
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Scan code  | QRCode
 
-# Map
+## Map
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Display local map | Location
 | Display nearby QR codes | QRCode
 | Display user's location relative to local map |
 
-# Leaderboard
+## Leaderboard
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Show top scoring individual codes | QRCode
@@ -56,7 +68,7 @@
 | Show individual place for each category |
 | Ranks players | 
 
-# Comment
+## Comment
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Placeholder | Player | 
