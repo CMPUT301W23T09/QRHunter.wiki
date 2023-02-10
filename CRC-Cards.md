@@ -8,10 +8,10 @@
 
 # QRCode
 | Responsibilities | Collaborators |
-| Able to be scanned by QR code scanner | ------------- |
-| ---------------- | Player |
-| ---------------- | Leaderboard |
-| ---------------- | Scanner |
+| Able to be scanned by QR code scanner | ------------- 
+| ---------------- | Player 
+| ---------------- | Leaderboard 
+| ---------------- | Scanner 
 | Placeholder | Placeholder
 
 # Photo
