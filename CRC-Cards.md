@@ -12,9 +12,21 @@
 | ------------------------- | ------------- |
 | Stores location of QR code | Location |
 | Stores photo of QR code | Photo |
-| Stores the hash value of the QR code |  |
+| Stores the hash value of the QR code | Comment |
 | Stores the score of the QR code |  |
-| Stores comments on QR code | Comment |
+| Stores comments on QR code |  |
+
+# QRCodeDatabase
+| Responsibilities | Collaborators |
+| Add QR codes with hash, location, photo, score, and comments  | QRCodeDatabaseConnector |
+| Update values for a QR code in the Firestore database | QRCode |
+| Read values of a QR code from Firestore database |  |
+| Delete a QR code from Firestore database |  |
+
+# QRCodeDatabaseConnector
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Connects to Firestore database | QRCodeDatabase |
 
 # Old CRC cards (delete later)
 ## Player
