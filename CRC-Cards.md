@@ -8,7 +8,10 @@
 
 # QRCode
 | Responsibilities | Collaborators |
-| ---------------- | ------------- |
+| Able to be scanned by QR code scanner | ------------- |
+| ---------------- | Player |
+| ---------------- | Leaderboard |
+| ---------------- | Scanner |
 | Placeholder | Placeholder
 
 # Photo
@@ -19,7 +22,8 @@
 
 # Location
 | Responsibilities | Collaborators |
-| ---------------- | ------------- |
+| ---------------- | QR Code |
+| ---------------- | Photo |
 | Placeholder | Placeholder
 
 # Scanner
