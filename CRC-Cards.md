@@ -5,9 +5,9 @@
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
 
-#QRCode
+# QRCode
 
-##QRCode
+## QRCode
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores location of QR code | Location |
