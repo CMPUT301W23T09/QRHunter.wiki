@@ -42,7 +42,7 @@
 | Displays visual representation and score of QR codes | QRCode |
 | Allows user to select a QR code to see more information | QRCodeActivity |
 | Gets sorted list of QR codes | QRCodeListController |
-| Allows user to sort QR codes by score in ascending and descending order |  |
+| Allows user to sort QR codes by score/date in ascending and descending order |  |
 
 ## QRCodeListController
 | Responsibilities | Collaborators |
@@ -52,7 +52,7 @@
 | Notifies the database to remove a QR code from user account | QRCodeActivity |
 | Updates values of stored in QRCode class | QRCodeListActivity |
 | Notifies the database about updates to the values of a QR code | Player |
-| Sorts the QR codes that the user has scanned in ascending/descending order |  |
+| Sorts the QR codes that the user has scanned by score/date in ascending/descending order |  |
 | Notifies QRCodeListActivity to display the list of QR codes |  | 
 
 ## QRCodeDatabase
