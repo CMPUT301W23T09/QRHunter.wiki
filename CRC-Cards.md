@@ -1,7 +1,7 @@
 # Player
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Keep a collection of QR codes | QRCode |
+| Contains a collection of QR codes the player has scanned | QRCode |
 | Track total score | Leaderboard |
 | Take QR code photos | Photo |
 | Leave comments on QR codes | Comment |
