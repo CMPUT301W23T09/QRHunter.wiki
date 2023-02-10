@@ -13,17 +13,57 @@
 | Stores location of QR code | Location |
 | Stores photo of QR code | Photo |
 | Stores the hash value of the QR code | Comment |
+| Stores the name of the QR code |  |
+| Stores the visual representation of the QR code |  |
 | Stores the score of the QR code |  |
-| Stores comments on QR code |  |
+| Stores comment on QR code |  |
+| Store player that scanned this code |  |
 
-# QRCodeDatabase
+## QRCodeActivity
 | Responsibilities | Collaborators |
-| Add QR codes with hash, location, photo, score, and comments  | QRCodeDatabaseConnector |
-| Update values for a QR code in the Firestore database | QRCode |
+| ------------------------- | ------------- |
+| Displays name, score, visual representation, comments, players, photo, and geolocation values kept in QRCode | QRCode |
+| Displays button to delete QR code | QRCodeListController |
+| Allows user to select long comments to view their full contents | QRCodeEditActivity |
+| Allows user to select their comment to edit it |  |
+| Displays close button to close the activity |  |
+
+## QRCodeEditActivity
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Displays original comment made by user (if any) | QRCode |
+| Allows user to add/edit their comment | QRCodeListController |
+| Displays button to confirm changes |  |
+| Notify QRCodeListController of any confirmed changes |  |
+
+## QRCodeListActivity
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Displays visual representation and score of QR codes | QRCode |
+| Allows user to select a QR code to see more information | QRCodeActivity |
+| Gets sorted list of QR codes | QRCodeListController |
+| Allows user to sort QR codes by score in ascending and descending order |  |
+
+## QRCodeListController
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores list of QR codes that the user has scanned | QRCode |
+| Gets current values of each QR code | QRCodeDatabase |
+| Notifies the database to remove a QR code from user account | QRCodeActivity |
+| Updates values of stored in QRCode class | QRCodeListActivity |
+| Notifies the database about updates to the values of a QR code |  |
+| Sorts the QR codes that the user has scanned in ascending/descending order |  |
+| Notifies QRCodeListActivity to display the list of QR codes |  | 
+
+## QRCodeDatabase
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Add QR codes with location, photos, hash, name, visual representation, score, comments, and players | QRCode |
+| Update values for a QR code in the Firestore database | QRCodeDatabaseConnector  |
 | Read values of a QR code from Firestore database |  |
 | Delete a QR code from Firestore database |  |
 
-# QRCodeDatabaseConnector
+## QRCodeDatabaseConnector
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Connects to Firestore database | QRCodeDatabase |
