@@ -1,4 +1,11 @@
 # Player
+
+## PlayerDatabaseHandler
+| Responsibilities          | Collaborators |
+| ------------------------- | ------------- |
+| Retrieves player entities | Player        |
+
+# Player
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a collection of QR codes the player has scanned | QRCode |
