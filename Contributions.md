@@ -9,6 +9,7 @@
 
 ### Frances
 - UI Mockups for Maps
+- Storyboard
 
 ### Irene
 - Developing the product backlog acceptance criterias
