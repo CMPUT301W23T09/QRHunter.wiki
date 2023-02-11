@@ -1,6 +1,6 @@
 # Player
 
-## PlayerDatabaseHandler
+## PlayerDatabase
 | Responsibilities          | Collaborators |
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
