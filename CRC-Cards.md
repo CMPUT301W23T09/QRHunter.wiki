@@ -5,6 +5,26 @@
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
 
+## Player
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
+| Placeholder | Placeholder |
+
+## ProfileActivity
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
+| Placeholder | Placeholder |
+
+## EditAccountActivity
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
+| Placeholder | Placeholder |
+
+## PlayerSearchActivity
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
+| Placeholder | Placeholder |
+
 # QRCode
 
 ## QRCode
@@ -111,12 +131,18 @@
 | Displays local map based on user location | MapController |
 | Displays pins of nearby QR codes |  |
 
+## QRSearchActivity
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
+| Allow user to search for nearby QR codes | MapController |
+| Displays nearby QR codes |  |
+
 ## MapController
 | Responsabilities | Collaborators |
 | ------------------------- | ------------- |
 | Gets user’s current location | Location |
 | Gets local map from current location | QRCodeDatabase |
-| Gets QR codes in local area |  |
+| Gets QR codes in local area | |
 | Sends local map to MapActivity for display |  |
 | Sends location of nearby QR codes to MapActivity for display |  |
 
