@@ -48,10 +48,11 @@
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores list of QR codes that the user has scanned | QRCode |
-| Gets current values of each QR code | QRCodeDatabase |
+| Queries for QR codes that user has scanned | QRCodeDatabase |
+| Gets current values of each QR code that user has scanned | QRCodeListActivity |
 | Notifies the database to remove a QR code from user account | QRCodeActivity |
-| Updates values of stored in QRCode class | QRCodeListActivity |
-| Notifies the database about updates to the values of a QR code | Player |
+| Updates values of stored in QRCode class | Player |
+| Notifies the database about updates to the values of a QR code | |
 | Sorts the QR codes that the user has scanned by score/date in ascending/descending order |  |
 | Notifies QRCodeListActivity to display the list of QR codes |  | 
 
@@ -62,11 +63,6 @@
 | Update values for a QR code in the Firestore database | QRCodeDatabaseConnector  |
 | Read values of a QR code from Firestore database |  |
 | Delete a QR code from Firestore database |  |
-
-## QRCodeDatabaseConnector
-| Responsibilities | Collaborators |
-| ------------------------- | ------------- |
-| Connects to Firestore database | QRCodeDatabase |
 
 # Leaderboard
 
