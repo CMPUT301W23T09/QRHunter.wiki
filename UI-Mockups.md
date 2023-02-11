@@ -1,2 +1,5 @@
-# WARNING! THIS IS STILL A DRAFT
-<img width="2426" alt="QRHunter - Mockups and Storyboard" src="https://user-images.githubusercontent.com/57468332/217716386-ffed7a13-c886-4df5-8ba1-a8650c4b054f.png">
+To see how a user interacts with the UI, please see our [UI Storyboard](https://github.com/CMPUT301W23T09/QRHunter/wiki/UI-Storyboard).
+
+It is recommended to open the below image in a new tab (or download and open with your program of choice) so that you can zoom in to read the text and see the details.
+
+<img width="3191" alt="QRHunter - Mockups and Storyboard" src="https://user-images.githubusercontent.com/57468332/218283670-523e2310-5be2-4f1c-aaa2-c2719ce006a5.png">
