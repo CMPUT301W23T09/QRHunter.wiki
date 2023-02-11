@@ -1,34 +1,36 @@
 # Player
 
 ## PlayerDatabaseHandler
-| Responsabilities          | Collaborators |
+| Responsibilities          | Collaborators |
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
 
 ## Player
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Placeholder | Placeholder |
+| Stores device ID | |
 
 ## ProfileActivity
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Placeholder | Placeholder |
 
 ## EditAccountActivity
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Placeholder | Placeholder |
 
 ## PlayerSearchActivity
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Placeholder | Placeholder |
+
+*Controllers to be implemented
 
 # QRCode
 
 ## QRCode
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores location of QR code | Location |
 | Stores photo of QR code | Photo |
@@ -106,39 +108,49 @@
 # Photo
 
 ## Photo
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores image of QR code location | Location |
+
+## CameraActivity
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows user to take photos | Photo |
+
+## CameraController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Saves images taken by CameraActivity into a Photo | Photo |
+| Sends the photo to ScannerController to store in a QRCode object | ScannerController |
 
 # Comment
 
 ## Comment
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores string comment of a player  | Player |
-
 
 # Map
 
 ## Location
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores geolocation coordinates  |  |
 
 ## MapActivity
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Displays local map based on user location | MapController |
 | Displays pins of nearby QR codes |  |
 
 ## QRSearchActivity
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Allow user to search for nearby QR codes | MapController |
 | Displays nearby QR codes |  |
 
 ## MapController
-| Responsabilities | Collaborators |
+| Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Gets user’s current location | Location |
 | Gets local map from current location | QRCodeDatabase |
@@ -146,59 +158,28 @@
 | Sends local map to MapActivity for display |  |
 | Sends location of nearby QR codes to MapActivity for display |  |
 
-# Old CRC cards (delete later)
-## Player
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Contains a collection of QR codes the player has scanned | QRCode |
-| Track total score | Leaderboard |
-| Take QR code photos | Photo |
-| Leave comments on QR codes | Comment |
+# Scanner
 
-## QRCode
+## ScannerActivity
 | Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Able to be scanned by QR code scanner | Scanner |
-| Provides | Player |
-| ---------------- | Leaderboard |
-| Placeholder | Placeholder
+| ------------- | ------------- |
+| Allows user to scan surroundings for a QR code | ScannerController |
+| Displays result upon successful scan | QRCodeActivity |
+| Allows user to choose whether to upload a location photo |  |
+| Allows user to choose whether to record location |  |
 
-## Photo
+## ScannerController
 | Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Store image of QR code | QRCode
-| Store image with QR code location | Location
+| ------------- | ------------- |
+| Detects QR code from scan | ScannerActivity |
+| Converts scanned image into QR hash  | QRCode |
+| Generates score, name, and visual representation of QR code | QRDatabase |
+| Records geolocation of QR code if user agrees | Location |
+| Opens up CameraActivity if user agrees to record a photo | CameraActivity |
+| Receives a photo from CameraActivity | QRCodeListController |
+| Stores the QR code information in a QRCode object |  |
+| Notifies the database to add a QR code to user account |  |
+| Notifies QRCodeListController to update the list of QR codes that the user has scanned |  |
 
-## Location
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Determines the position of the player | Map |
-| ---------------- | Photo |
-| ---------------- | QR Code |
-| Placeholder | Placeholder
-
-## Scanner
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Scan code  | QRCode
-
-## Map
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Display local map | Location
-| Display nearby QR codes | QRCode
-| Display user's location relative to local map |
-
-## Leaderboard
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Show top scoring individual codes | QRCode
-| Show top scoring players by total points | Player
-| Show top scoring players by number of codes |
-| Show individual place for each category |
-| Ranks players | 
-
-## Comment
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Placeholder | Player | 
+# NavigationBar
+To be filled
