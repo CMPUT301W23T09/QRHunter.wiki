@@ -1,15 +1,15 @@
 # Player
 
 ## PlayerDatabaseHandler
-| Responsibilities          | Collaborators |
+| Responsabilities          | Collaborators |
 | ------------------------- | ------------- |
 | Retrieves player entities | Player        |
 
 # QRCode
 
 ## QRCode
-| Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| Responsabilities | Collaborators |
+| ------------- | ------------- |
 | Stores location of QR code | Location |
 | Stores photo of QR code | Photo |
 | Stores the hash value of the QR code | Comment |
@@ -21,7 +21,7 @@
 
 ## QRCodeActivity
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| ------------- | ------------- |
 | Displays name, score, visual representation, comments, players, photo, and geolocation values kept in QRCode | QRCode |
 | Displays button to delete QR code | QRCodeListController |
 | Allows user to select long comments to view their full contents | QRCodeEditActivity |
@@ -30,7 +30,7 @@
 
 ## QRCodeEditActivity
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| ------------- | ------------- |
 | Displays original comment made by user (if any) | QRCode |
 | Allows user to add/edit their comment | QRCodeListController |
 | Displays button to confirm changes |  |
@@ -38,7 +38,7 @@
 
 ## QRCodeListActivity
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| ------------- | ------------- |
 | Displays visual representation and score of QR codes | QRCode |
 | Allows user to select a QR code to see more information | QRCodeActivity |
 | Gets sorted list of QR codes | QRCodeListController |
@@ -46,7 +46,7 @@
 
 ## QRCodeListController
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| ------------- | ------------- |
 | Stores list of QR codes that the user has scanned | QRCode |
 | Queries for QR codes that user has scanned | QRCodeDatabase |
 | Gets current values of each QR code that user has scanned | QRCodeListActivity |
@@ -58,7 +58,7 @@
 
 ## QRCodeDatabase
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
+| ------------- | ------------- |
 | Add QR codes with location, photos, hash, name, visual representation, score, comments, and players | QRCode |
 | Update values for a QR code in the Firestore database | QRCodeDatabaseConnector  |
 | Read values of a QR code from Firestore database |  |
@@ -68,20 +68,57 @@
 
 ## LeaderboardActivity
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
-| Allows user to select which ranking they want to see(highest total points, number of QR codes scanned, or top-scoring QR code) | Player |
-| Displays top players of the ranking | LeaderboardController |
+| ------------- | ------------- |
+| Allows user to select which ranking they want to see(highest total points, number of QR codes scanned, or top-scoring QR code) | LeaderboardController |
+| Displays top players of the ranking | |
 | Display estimate of user’s rank in each ranking | |
 
 ## LeaderboardController
 | Responsibilities | Collaborators |
-| ------------------------- | ------------- |
-| Get top players based for the each ranking system | QRCodeDatabase |
+| ------------- | ------------- |
+| Get top players based on each ranking system | QRCodeDatabase |
 | Store top players for each ranking system | LeaderboardActivity |
 | Get estimate of user’s rank for each ranking system | Player |
 | Store estimate of user’s rank for each ranking system |  |
 | Store currently selected ranking |  |
 | Notify LeaderboardActivity to display selected ranking |  |
+
+# Photo
+
+## Photo
+| Responsabilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores image of QR code location | Location |
+
+# Comment
+
+## Comment
+| Responsabilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores string comment of a player  | Player |
+
+
+# Map
+
+## Location
+| Responsabilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores geolocation coordinates  |  |
+
+## MapActivity
+| Responsabilities | Collaborators |
+| ------------------------- | ------------- |
+| Displays local map based on user location | MapController |
+| Displays pins of nearby QR codes |  |
+
+## MapController
+| Responsabilities | Collaborators |
+| ------------------------- | ------------- |
+| Gets user’s current location | Location |
+| Gets local map from current location | QRCodeDatabase |
+| Gets QR codes in local area |  |
+| Sends local map to MapActivity for display |  |
+| Sends location of nearby QR codes to MapActivity for display |  |
 
 # Old CRC cards (delete later)
 ## Player
