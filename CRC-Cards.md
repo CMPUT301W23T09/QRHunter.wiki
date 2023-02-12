@@ -27,6 +27,7 @@
 | Stores a username as a string inputted by the player | LandingScreenActivity |
 
 ## LandingScreenActivty
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Displays landing signup screen | LandingScreenController |
 | Prompts player to enter contact information | |
