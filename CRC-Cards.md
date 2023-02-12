@@ -3,7 +3,7 @@
 ## PlayerDatabase
 | Responsibilities          | Collaborators |
 | ------------------------- | ------------- |
-| Connects to the player Firebase collection database | Player        |
+| Connects to the player Firebase collection database | Player |
 | Creates new player data in the database |
 | Retrieve player data from the database |
 | Updates player data in the database |
@@ -18,7 +18,19 @@
 ## PlayerProfileActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Placeholder | Placeholder |
+| Displays the amount of QR codes the profile's player has scanned and their ranking from PlayerProfileController | NavigationBarFragment |
+| Displays the amount of points the profile's player has and their ranking from PlayerProfileController | PlayerEditAccountActivity
+| Displays the worth top QR code the profile's player and it's ranking from PlayerProfileController| QRCodeActivity
+| Displays all QR codes the player has scanned and allows them to switch to QRCodeActivity | PlayerProfileController
+| Contains the NavigationBarFragment to allow swapping to other activities |
+| Allow user to switch to PlayerEditAccountActivity | 
+
+## PlayerProfileController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Retrieves player information from the PlayerDatabase to be shown on the PlayerProfileActivity | PlayerDatabase |
+| Retrieves the total points/codes scanned/top code the player has obtained from the QRDatabase to be displayed to the PlayerProfileActivity | QRDatabase
+| | PlayerProfileActivity
 
 ## PlayerEditAccountActivity
 | Responsibilities | Collaborators |
@@ -47,6 +59,17 @@
 
 # QRCode
 
+## QRDatabase
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Connects to the QR Firebase collection database | QRCode |
+| Creates a new QR code in the database | Player |
+| Retrieve a QR code from the database |
+| Retrieve QR codes around a location from the database |
+| Retrieve QR codes a player has scanned |
+| Updates a QR code in the database |
+| Deletes a QR code from the database |
+
 ## QRCode
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
@@ -58,6 +81,11 @@
 | Stores the score of the QR code |  |
 | Stores comment on QR code |  |
 | Store player that scanned this code |  |
+
+## Location
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| TODO |
 
 ## QRCodeActivity
 | Responsibilities | Collaborators |
