@@ -17,10 +17,12 @@
 | Contains contact information | LandingScreenActivity |
 
 ## UUIDDeviceGenerator
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Retrieves device UUID | |
 
 ## PlayerDisplayName
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores a username as a string inputted by the player | LandingScreenActivity |
 
@@ -31,6 +33,7 @@
 | Displays text field for player to enter their display name | |
 
 ## LandingScreenController
+| Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Checks if player data is in player database | PlayerDatabase |
 | If player data is not found displays the landing screen | LandingScreenActivity |
