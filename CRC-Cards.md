@@ -20,16 +20,16 @@
 | ------------- | ------------- |
 | Displays the amount of QR codes the profile's player has scanned and their ranking from PlayerProfileController | NavigationBarFragment |
 | Displays the amount of points the profile's player has and their ranking from PlayerProfileController | PlayerEditAccountActivity
-| Displays the worth top QR code the profile's player and it's ranking from PlayerProfileController| QRCodeActivity
-| Displays all QR codes the player has scanned and allows them to switch to QRCodeActivity | PlayerProfileController
-| Contains the NavigationBarFragment to allow swapping to other activities |
-| Allow user to switch to PlayerEditAccountActivity | 
+| Displays the worth of the top QR code the profile's player and it's ranking from PlayerProfileController | QRCodeFragment
+| Contains the NavigationBarFragment to allow swapping to other activities | PlayerProfileController
+| Contains the QRCodeListFragment to display the QR codes of the player | QRCodeListFragment
+| Allow user to switch to PlayerEditAccountActivity |
 
 ## PlayerProfileController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Retrieves player information from the PlayerDatabase to be shown on the PlayerProfileActivity | PlayerDatabase |
-| Retrieves the total points/codes scanned/top code the player has obtained from the QRDatabase to be displayed to the PlayerProfileActivity | QRDatabase
+| Retrieves QRCode related information obtained from the QRDatabase to be displayed to the PlayerProfileActivity | QRDatabase
 | | PlayerProfileActivity
 
 ## PlayerEditAccountActivity
@@ -87,42 +87,34 @@
 | ------------- | ------------- |
 | TODO |
 
-## QRCodeActivity
+## QRCodeFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Displays name, score, visual representation, comments, players, photo, and geolocation values kept in QRCode | QRCode |
 | Displays button to delete QR code | QRCodeListController |
-| Allows user to select long comments to view their full contents | QRCodeEditActivity |
+| Allows user to select long comments to view their full contents |  |
 | Allows user to select their comment to edit it |  |
 | Displays close button to close the activity |  |
+| Notify QRCodeListController of any confirmed changes |
 
-## QRCodeEditActivity
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Displays original comment made by user (if any) | QRCode |
-| Allows user to add/edit their comment | QRCodeListController |
-| Displays button to confirm changes |  |
-| Notify QRCodeListController of any confirmed changes |  |
-
-## QRCodeListActivity
+## QRCodeListFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Displays visual representation and score of QR codes | QRCode |
-| Allows user to select a QR code to see more information | QRCodeActivity |
+| Allows user to select a QR code to see more information | QRCodeFragment |
 | Gets sorted list of QR codes | QRCodeListController |
 | Allows user to sort QR codes by score/date in ascending and descending order |  |
 
 ## QRCodeListController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Stores list of QR codes that the user has scanned | QRCode |
-| Queries for QR codes that user has scanned | QRCodeDatabase |
-| Gets current values of each QR code that user has scanned | QRCodeListActivity |
-| Notifies the database to remove a QR code from user account | QRCodeActivity |
+| Retrieves list of QR codes that the user has scanned | QRCode |
+| Gets current values of each QR code that user has scanned | QRCodeListFragment |
+| Notifies the database to remove a QR code from user account | QRCodeFragment |
 | Updates values of stored in QRCode class | Player |
-| Notifies the database about updates to the values of a QR code | |
+| Notifies the database about updates to the values/status of a QR code | |
 | Sorts the QR codes that the user has scanned by score/date in ascending/descending order |  |
-| Notifies QRCodeListActivity to display the list of QR codes |  | 
+| Notifies QRCodeListFragment to display the list of QR codes |  | 
 
 ## QRCodeDatabase
 | Responsibilities | Collaborators |
@@ -213,7 +205,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Allows user to scan surroundings for a QR code | ScannerController |
-| Displays result upon successful scan | QRCodeActivity |
+| Displays result upon successful scan | QRCodeFragment |
 | Allows user to choose whether to upload a location photo | NavigationBarFragment |
 | Allows user to choose whether to record location |  |
 | Contains the NavigationBarFragment to allow swapping to other activities | 
