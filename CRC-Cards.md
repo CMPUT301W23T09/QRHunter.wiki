@@ -3,29 +3,47 @@
 ## PlayerDatabase
 | Responsibilities          | Collaborators |
 | ------------------------- | ------------- |
-| Retrieves player entities | Player        |
+| Connects to the player Firebase collection database | Player        |
+| Creates new player data in the database |
+| Retrieve player data from the database |
+| Updates player data in the database |
+| Deletes player data in the database |
 
 ## Player
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Stores device ID | |
+| Has a device ID and username |
+| Has contact information |
 
-## ProfileActivity
+## PlayerProfileActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Placeholder | Placeholder |
 
-## EditAccountActivity
+## PlayerEditAccountActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Placeholder | Placeholder |
 
-## PlayerSearchActivity
+## PlayerSearchResultsActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Placeholder | Placeholder |
+| Contains the PlayerSearchFragment to allow searching for players | PlayerSearchFragment |
+| Displays search results from PlayerSearchResultsController matching the searched username | PlayerSearchResultsController
+| Allows users to select a player search result to navigate to PlayerProfileActivity | PlayerProfileActivity
+| Contains the NavigationBarFragment to allow swapping to other activities | NavigationBarFragment
 
-*Controllers to be implemented
+## PlayerSearchFragment
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Search bar to recieve user input on a player name to be searched | PlayerSearchResultsController |
+| Allows user to change activity to PlayerSearchResultsActivity | PlayerSearchResultsActivity
+
+## PlayerSearchResultsController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Searches for matching players from PlayerDatabase given a username and sends it to PlayerSearchResultsActivity | PlayerDatabase |
+| | PlayerSearchResultsActivity |
 
 # QRCode
 
@@ -92,8 +110,10 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Allows user to select which ranking they want to see(highest total points, number of QR codes scanned, or top-scoring QR code) | LeaderboardController |
-| Displays top players of the ranking | |
-| Display estimate of user’s rank in each ranking | |
+| Displays top players of the ranking | PlayerSearchFragment |
+| Display estimate of user’s rank in each ranking | NavigationBarFragment |
+| Contains the PlayerSearchFragment to switch to searching for players |
+| Contains the NavigationBarFragment to allow swapping to other activities |
 
 ## LeaderboardController
 | Responsibilities | Collaborators |
@@ -116,6 +136,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Allows user to take photos | Photo |
+| | CameraController |
 
 ## CameraController
 | Responsibilities | Collaborators |
@@ -165,8 +186,9 @@
 | ------------- | ------------- |
 | Allows user to scan surroundings for a QR code | ScannerController |
 | Displays result upon successful scan | QRCodeActivity |
-| Allows user to choose whether to upload a location photo |  |
+| Allows user to choose whether to upload a location photo | NavigationBarFragment |
 | Allows user to choose whether to record location |  |
+| Contains the NavigationBarFragment to allow swapping to other activities | 
 
 ## ScannerController
 | Responsibilities | Collaborators |
@@ -182,4 +204,16 @@
 | Notifies QRCodeListController to update the list of QR codes that the user has scanned |  |
 
 # NavigationBar
-To be filled
+
+## NavigationBarFragment
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Displays Scan QR, My Profile, QR Finder, & Social as clickable options |
+
+## NavigationBarController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows changing the current activity to one of the Scan QR, My Profile, QR Finder, or Social screens | ScannerActivity |
+| | ProfileActivity |
+| | MapActivity |
+| | LeaderboardActivity |
