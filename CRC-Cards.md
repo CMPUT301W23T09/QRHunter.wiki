@@ -29,7 +29,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Retrieves player information from the PlayerDatabase to be shown on the PlayerProfileActivity | PlayerDatabase |
-| Retrieves QRCode related information obtained from the QRDatabase to be displayed to the PlayerProfileActivity | QRDatabase
+| Retrieves QRCode related information obtained from the QRCodeDatabase to be displayed to the PlayerProfileActivity | QRCodeDatabase
 | | PlayerProfileActivity
 
 ## PlayerEditAccountActivity
@@ -59,17 +59,6 @@
 
 # QRCode
 
-## QRDatabase
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Connects to the QR Firebase collection database | QRCode |
-| Creates a new QR code in the database | Player |
-| Retrieve a QR code from the database |
-| Retrieve QR codes around a location from the database |
-| Retrieve QR codes a player has scanned |
-| Updates a QR code in the database |
-| Deletes a QR code from the database |
-
 ## QRCode
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
@@ -85,12 +74,13 @@
 ## Location
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Contains x and y coordinates of location |
+| Contains longitude and latitude of location |
 
 ## QRCodeFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Displays name, score, visual representation, comments, players, user's photo, and geolocation values kept in QRCode | QRCode |
+| Shows all other players who scanned this QRCode
 | Displays button to delete QR code | QRCodeListController |
 | Allows user to select long comments to view their full contents |  |
 | Allows user to select their comment to edit it |  |
@@ -119,10 +109,14 @@
 ## QRCodeDatabase
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
+| Connects to the QR Firebase collection database |
 | Add QR codes with location, photos, hash, name, visual representation, score, comments, and players | QRCode |
 | Update values for a QR code in the Firestore database | QRCodeDatabaseConnector  |
 | Read values of a QR code from Firestore database |  |
 | Delete a QR code from Firestore database |  |
+| Retrieve the top QR codes sorted by points in descending order
+| Retrieve QR codes around a location from the database |
+| Retrieve QR codes a player has scanned |
 
 # Leaderboard
 
@@ -164,13 +158,18 @@
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Displays local map based on user location | MapController |
-| Displays pins of nearby QR codes |  |
+| Displays pins of QR codes | NavigationBarFragment |
+| Contains the NavigationBarFragment to allow swapping to other activities | QRCode
+| Allows the user to search for local QR codes | Location
+| QR codes can be clicked to open the QRCodeFragment | QRCodeLocalSearchFragment
+| | QRCodeFragment
 
-## QRSearchActivity
+
+## QRCodeLocalSearchFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Allow user to search for nearby QR codes | MapController |
-| Displays nearby QR codes |  |
+| Display nearby QR codes | MapController |
+| | QRCode |
 
 ## MapController
 | Responsibilities | Collaborators |
@@ -198,10 +197,11 @@
 | Allows user to take photos | Photo |
 | Detects QR code from scan | ScannerActivity |
 | Converts scanned image into QR hash  | QRCode |
-| Generates score, name, and visual representation of QR code | QRDatabase |
+| Generates score, name, and visual representation of QR code | QRCodeDatabase |
 | Records geolocation of QR code if user agrees | Location |
 | Opens up ScannerLocationActivity if user agrees to record a photo | ScannerLocationActivity |
-| Receives a photo from ScannerLocationActivity | QRDatabase |
+| Receives a photo from ScannerLocationActivity | QRCodeDatabase |
+| Compresses photos 
 | Notifies the database to add a QR code to user account |  |
 
 ## Photo
