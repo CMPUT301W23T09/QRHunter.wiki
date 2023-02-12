@@ -74,23 +74,23 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores location of QR code | Location |
-| Stores photo of QR code | Photo |
+| Stores photos of QR code | Photo |
 | Stores the hash value of the QR code | Comment |
 | Stores the name of the QR code | Player |
 | Stores the visual representation of the QR code |  |
 | Stores the score of the QR code |  |
-| Stores comment on QR code |  |
+| Stores comments on QR code |  |
 | Store players that scanned this code |  |
 
 ## Location
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Contains x and y coordinates of |
+| Contains x and y coordinates of location |
 
 ## QRCodeFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Displays name, score, visual representation, comments, players, photo, and geolocation values kept in QRCode | QRCode |
+| Displays name, score, visual representation, comments, players, user's photo, and geolocation values kept in QRCode | QRCode |
 | Displays button to delete QR code | QRCodeListController |
 | Allows user to select long comments to view their full contents |  |
 | Allows user to select their comment to edit it |  |
@@ -151,6 +151,7 @@
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
 | Stores string comment of a player  | Player |
+| Stores the player that made the comment |
 
 # Map
 
@@ -206,7 +207,8 @@
 ## Photo
 | Responsibilities | Collaborators |
 | ------------------------- | ------------- |
-| Stores an image | 
+| Stores an image | Player |
+| Stores player who took the image
 
 ## ScannerLocationActivity
 | Responsibilities | Collaborators |
