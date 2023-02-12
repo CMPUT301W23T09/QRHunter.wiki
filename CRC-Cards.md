@@ -12,8 +12,9 @@
 ## Player
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Has a device ID and username |
-| Has contact information |
+| Contains a unique username | |
+| Contains device ID | |
+| Has contact information | |
 
 ## PlayerProfileActivity
 | Responsibilities | Collaborators |
@@ -35,7 +36,9 @@
 ## PlayerEditAccountActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Placeholder | Placeholder |
+| Allows for editing of player information | Player |
+| | PlayerDatabase
+| | PlayerProfile Activity |
 
 ## PlayerSearchResultsActivity
 | Responsibilities | Collaborators |
