@@ -17,7 +17,7 @@
 - Determining which tasks must be completed by the halfway checkpoint
 
 ### Jordan
-- Placeholder
+- CRC Cards
 
 ### John
 - UI Mockups for landing (login), home, user profile, and selected QR code screens.
