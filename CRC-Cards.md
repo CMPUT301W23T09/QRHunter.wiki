@@ -12,9 +12,31 @@
 ## Player
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Contains a unique username | |
-| Contains device ID | |
-| Has contact information | |
+| Contains device associated with UUID | UUIDDeviceGenerator |
+| Contains a unique username | PlayerDisplayName |
+| Contains contact information | LandingScreenActivity |
+
+## UUIDDeviceGenerator
+| ------------- | ------------- |
+| Retrieves device UUID | |
+
+## PlayerDisplayName
+| ------------- | ------------- |
+| Stores a username as a string inputted by the player | LandingScreenActivity |
+
+## LandingScreenActivty
+| ------------- | ------------- |
+| Displays landing signup screen | LandingScreenController |
+| Prompts player to enter contact information | |
+| Displays text field for player to enter their display name | |
+
+## LandingScreenController
+| ------------- | ------------- |
+| Checks if player data is in player database | PlayerDatabase |
+| If player data is not found displays the landing screen | LandingScreenActivity |
+| Validates whether a player display name is unique, if not prompt player to enter another display name | PlayerDisplayName |
+
+
 
 ## PlayerProfileActivity
 | Responsibilities | Collaborators |
