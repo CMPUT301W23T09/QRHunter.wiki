@@ -80,12 +80,12 @@
 | Stores the visual representation of the QR code |  |
 | Stores the score of the QR code |  |
 | Stores comment on QR code |  |
-| Store player that scanned this code |  |
+| Store players that scanned this code |  |
 
 ## Location
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| TODO |
+| Contains x and y coordinates of |
 
 ## QRCodeFragment
 | Responsibilities | Collaborators |
@@ -145,25 +145,6 @@
 | Store currently selected ranking |  |
 | Notify LeaderboardActivity to display selected ranking |  |
 
-# Photo
-
-## Photo
-| Responsibilities | Collaborators |
-| ------------------------- | ------------- |
-| Stores image of QR code location | Location |
-
-## CameraActivity
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Allows user to take photos | Photo |
-| | CameraController |
-
-## CameraController
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Saves images taken by CameraActivity into a Photo | Photo |
-| Sends the photo to ScannerController to store in a QRCode object | ScannerController |
-
 # Comment
 
 ## Comment
@@ -199,7 +180,7 @@
 | Sends local map to MapActivity for display |  |
 | Sends location of nearby QR codes to MapActivity for display |  |
 
-# Scanner
+# Scanner & Photo
 
 ## ScannerActivity
 | Responsibilities | Collaborators |
@@ -207,21 +188,31 @@
 | Allows user to scan surroundings for a QR code | ScannerController |
 | Displays result upon successful scan | QRCodeFragment |
 | Allows user to choose whether to upload a location photo | NavigationBarFragment |
-| Allows user to choose whether to record location |  |
+| Allows user to choose whether to record location and swaps to ScannerLocationActivity if chosen |  |
 | Contains the NavigationBarFragment to allow swapping to other activities | 
 
 ## ScannerController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
+| Allows user to take photos | Photo |
 | Detects QR code from scan | ScannerActivity |
 | Converts scanned image into QR hash  | QRCode |
 | Generates score, name, and visual representation of QR code | QRDatabase |
 | Records geolocation of QR code if user agrees | Location |
-| Opens up CameraActivity if user agrees to record a photo | CameraActivity |
-| Receives a photo from CameraActivity | QRCodeListController |
-| Stores the QR code information in a QRCode object |  |
+| Opens up ScannerLocationActivity if user agrees to record a photo | ScannerLocationActivity |
+| Receives a photo from ScannerLocationActivity | QRDatabase |
 | Notifies the database to add a QR code to user account |  |
-| Notifies QRCodeListController to update the list of QR codes that the user has scanned |  |
+
+## Photo
+| Responsibilities | Collaborators |
+| ------------------------- | ------------- |
+| Stores an image | 
+
+## ScannerLocationActivity
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows user to take photos | Photo |
+| Returns taken photo to ScannerController | ScannerController
 
 # NavigationBar
 
