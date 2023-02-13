@@ -62,9 +62,14 @@
 ## PlayerEditAccountActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Allows for editing of player information | Player |
-| | PlayerDatabase
-| | PlayerProfile Activity |
+| Displays page where the player can view their contact information  | PlayerProfileController |
+| Displays a button to edit existing contact information | PlayerDatabase |
+
+## PlayerEditAccountController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows the player to edit their contact information | PlayerEditAccountAcitivity|
+| | PlayerDatabase |
 
 ## PlayerSearchResultsActivity
 | Responsibilities | Collaborators |
