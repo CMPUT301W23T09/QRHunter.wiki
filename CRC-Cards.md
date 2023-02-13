@@ -12,34 +12,23 @@
 ## Player
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Contains device associated with UUID | UUIDDeviceGenerator |
-| Contains a unique username | PlayerDisplayName |
-| Contains contact information | LandingScreenActivity |
-
-## UUIDDeviceGenerator
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Retrieves device UUID | |
-
-## PlayerDisplayName
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Stores a username as a string inputted by the player | LandingScreenActivity |
+| Contains device associated with UUID | LandingScreenActivity  |
+| Contains a unique username | |
+| Contains contact information | |
 
 ## LandingScreenActivty
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Displays landing signup screen | LandingScreenController |
 | Prompts player to enter contact information | |
-| Displays text field for player to enter their display name | |
+| Displays text fields for player to enter their username, phone number and email |
 
 ## LandingScreenController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Checks if player data is in player database | PlayerDatabase |
 | If player data is not found displays the landing screen | LandingScreenActivity |
-| Validates whether a player display name is unique, if not prompt player to enter another display name | PlayerDisplayName |
-
+| Validates whether a player username is unique, if not prompt player to enter another display name | Player |
 
 
 ## PlayerProfileActivity
@@ -62,8 +51,8 @@
 ## PlayerEditAccountActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Displays page where the player can view their contact information  | PlayerProfileController |
-| Displays a button to edit existing contact information | PlayerDatabase |
+| Displays page where the player can view their contact information  | PlayerDatabase |
+| Displays a button to edit existing contact information | Player |
 
 ## PlayerEditAccountController
 | Responsibilities | Collaborators |
