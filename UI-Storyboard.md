@@ -2,7 +2,7 @@ To see each screen in more detail, please see our [UI Mockups](https://github.co
 
 It is recommended to open the below image in a new tab (or download and open with your program of choice) so that you can zoom in to read the text and see the details.
 
-Used Figma to create storyboard diagrams with:
+Used Figma to create storyboard diagrams along with:
 - Material Design Icons (https://www.figma.com/community/file/878585965681562011) by smrkv (https://www.figma.com/@smrkv)
 - Material 3 Design Kit (https://www.figma.com/community/file/1035203688168086460) by Material Design (https://www.figma.com/@materialdesign)
 
