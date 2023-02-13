@@ -6,7 +6,7 @@ It is recommended to open the below image in a new tab (or download and open wit
 <img width="360" alt="Landing Screen" src="https://user-images.githubusercontent.com/57468332/218338188-99f2b6c6-b5f3-4c22-bb04-1e6b997ea2ce.png">
 
 # Home Screen (Scan QR)
-<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/57468332/218338200-56ed1f64-5673-40a7-8413-867bdcfec374.png">
+<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/57468332/218355448-f858db2d-9e19-4d7b-a9ff-51cac18a6f62.png">
 
 # My Profile
 <img width="1160" alt="My Profile" src="https://user-images.githubusercontent.com/57468332/218338211-c0b0ceb6-2c59-4705-840d-8b863788615c.png">
