@@ -6,7 +6,7 @@ It is recommended to open the below image in a new tab (or download and open wit
 <img width="2304" alt="Opening the App" src="https://user-images.githubusercontent.com/57468332/218336575-048ebb70-998a-4b08-9e7e-9a57197d7c62.png">
 
 # Scanning and Adding QR codes
-<img width="2637" alt="Scanning and Adding QR Codes" src="https://user-images.githubusercontent.com/57468332/218336670-d367259f-8731-4db7-ad0f-f19fc6a94f9c.png">
+<img width="2637" alt="Scanning and Adding QR Codes" src="https://user-images.githubusercontent.com/57468332/218355522-f02d1030-af90-4c7c-8fab-5c6dddf74fe7.png">
 
 # Viewing my QR Codes
 <img width="2136" alt="Viewing My QR Codes" src="https://user-images.githubusercontent.com/57468332/218336698-c5549467-eb35-4fc9-9c60-59940d773328.png">
