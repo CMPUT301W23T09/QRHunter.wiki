@@ -144,18 +144,28 @@
 | ------------- | ------------- |
 | Allows user to select which ranking they want to see(highest total points, number of QR codes scanned, or top-scoring QR code) | LeaderboardController |
 | Displays top players of the ranking | PlayerSearchFragment |
-| Display estimate of user’s rank in each ranking | NavigationBarFragment |
-| Contains the PlayerSearchFragment to switch to searching for players |
-| Contains the NavigationBarFragment to allow swapping to other activities |
+| Display estimate of user’s rank in each ranking using the Leaderboard | NavigationBarFragment |
+| Contains the PlayerSearchFragment to switch to searching for players | PlayerLeaderboard |
+| Contains the NavigationBarFragment to allow swapping to other activities | QRLeaderboard |
+
+## PlayerLeaderboard
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Stores a list of players and their ranking in descending order | Player |
+
+## QRLeaderboard
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Stores a list of QRCodes and their ranking in descending order | QRCode |
 
 ## LeaderboardController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Get top players based on each ranking system | QRCodeDatabase |
+| Get top players/QR codes based on each ranking system | QRCodeDatabase |
 | Store top players for each ranking system | LeaderboardActivity |
 | Get estimate of user’s rank for each ranking system | Player |
-| Store estimate of user’s rank for each ranking system |  |
-| Store currently selected ranking |  |
+| Store estimate of user’s rank for each ranking system | PlayerLeaderboard |
+| Store currently selected ranking | QRLeaderboard |
 | Notify LeaderboardActivity to display selected ranking |  |
 
 # Comment
