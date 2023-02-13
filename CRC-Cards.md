@@ -152,11 +152,13 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores a list of players and their ranking in descending order | Player |
+| Retrieve a player's ranking | Player |
 
 ## QRLeaderboard
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores a list of QRCodes and their ranking in descending order | QRCode |
+| Retrieve a QRCode's ranking | QRCode |
 
 ## LeaderboardController
 | Responsibilities | Collaborators |
