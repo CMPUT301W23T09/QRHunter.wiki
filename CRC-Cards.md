@@ -94,11 +94,6 @@
 | Stores comments on QR code |  |
 | Store players that scanned this code |  |
 
-## Location
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Contains longitude and latitude of location |
-
 ## QRCodeFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
