@@ -30,8 +30,7 @@ It is recommended to open the below image in a new tab (or download and open wit
 <img width="2406" alt="Searching and Viewing Other Player Profiles" src="https://user-images.githubusercontent.com/57468332/218336974-062cee72-5e7f-4739-b027-3188fec201a4.png">
 
 # Searching for Nearby QR Codes
-<img width="2162" alt="Searching for Nearby QR Codes" src="https://user-images.githubusercontent.com/57468332/218337161-c9ed2f8d-fc0a-40eb-aaad-80374e05ee65.png">
-
+<img width="2162" alt="Searching for Nearby QR Codes" src="https://user-images.githubusercontent.com/57468332/218355814-2e337166-f1bd-4bf5-bd17-9ef57ca27c69.png">
 
 # Accessing Settings
 <img width="3707" alt="Accessing Settings" src="https://user-images.githubusercontent.com/57468332/218337012-ed2d125e-181c-461f-938f-036078269a19.png">
