@@ -4,7 +4,7 @@
 | Responsibilities          | Collaborators |
 | ------------------------- | ------------- |
 | Connects to the player Firebase collection database | Player |
-| Creates new player data in the database |
+| Creates new player data in the database | QRDatabase |
 | Retrieve player data from the database |
 | Updates player data in the database |
 | Deletes player data in the database |
@@ -13,8 +13,9 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Contains device associated with UUID | LandingScreenActivity  |
-| Contains a unique username | |
+| Contains a unique username | QRCode |
 | Contains contact information | |
+| Contains the player's scanned QRCodes |
 
 ## LandingScreenActivty
 | Responsibilities | Collaborators |
