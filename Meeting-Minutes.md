@@ -7,7 +7,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - [ ] Irene
 - [ ] John
 - [ ] Jordan
-- [ ] William*
+- [ ] William
 
 \* denotes notetaker
 
