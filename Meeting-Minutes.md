@@ -3,19 +3,22 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 # 2023-02-16
 ## Attendance
 - [ ] Andy
-- [ ] Frances
-- [ ] Irene
-- [ ] John
-- [ ] Jordan
-- [ ] William
+- [x] Frances
+- [x] Irene
+- [x] John
+- [x] Jordan*
+- [x] William
 
 \* denotes notetaker
 
 ## Discussion Points
-
+- Reviewed project part 2 and clarified any misunderstandings
+- Reviewed project part 3 deliverables
+- Distributed work among group members through assignment in issues section
+- Implemented Javadoc action to automatically update documentation whenever commits are made to the main branch
 
 ## Goals
-
+- [ ] Complete one of the user stories assigned by the end of reading week
 
 ## Questions
 
