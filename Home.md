@@ -14,3 +14,6 @@
 - [UI Mockups](https://github.com/CMPUT301W23T09/QRHunter/wiki/UI-Mockups)
 - [UI Storyboard](https://github.com/CMPUT301W23T09/QRHunter/wiki/UI-Storyboard)
 - [Contributions](https://github.com/CMPUT301W23T09/QRHunter/wiki/Contributions#project-part-2)
+
+# Project Part 3 Deliverables
+- [Javadocs](https://cmput301w23t09.github.io/QRHunter)
