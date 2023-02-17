@@ -7,11 +7,11 @@
   - Location description/descriptor 
   - i.e "On the table in room 2-B"
 
-## Project boards 
+## Project Boards 
 - Ensure you fully understand user stories 
   - Better to ask prof for further clarification rather than to assume
 
-## CRC cards 
+## CRC Cards 
 - It's important for each member of the group to be informed of all the pieces 
   - Understand the importance of the CRC cards; their functionality
 - Collaboration works in both directions 
