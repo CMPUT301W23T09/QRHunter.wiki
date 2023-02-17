@@ -18,7 +18,17 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Implemented Javadoc action to automatically update documentation whenever commits are made to the main branch
 
 ## Goals
-- [ ] Complete one of the user stories assigned by the end of reading week
+- [ ] Get navigation bar setup before reading week
+- [ ] Each person completes at least one user story by the end of reading week
+
+## Assigned Tasks:
+- Andy: Placeholder
+- Frances: [#3](../../issues/3), [#8](../../issues/8)
+- Irene: [#5](../../issues/5), [#15](../../issues/15), [#17](../../issues/17)
+- John: [#14](../../issues/14), [#20](../../issues/20)
+- Jordan: [#2](../../issues/2)
+- William: [#7](../../issues/7), [#22](../../issues/22)
+
 
 ## Questions
 
