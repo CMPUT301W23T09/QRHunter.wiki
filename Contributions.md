@@ -3,8 +3,7 @@
 
 # Project Part 2
 ### Andy
-- UI Mockups for the social screen
-- CRC Cards
+- UI Mockups and storyboard for the social screen and map
 - Developing the product backlog acceptance criterias
 
 ### Frances
