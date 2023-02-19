@@ -2,7 +2,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 
 # 2023-02-16
 ## Attendance
-- [ ] Andy
+- [ ] Andy (Was writing an exam)
 - [x] Frances
 - [x] Irene
 - [x] John
