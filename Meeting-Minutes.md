@@ -2,20 +2,26 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 
 # 2023-02-27
 ## Attendance
-- [ ] Andy
-- [ ] Frances
-- [ ] Irene
-- [ ] John*
-- [ ] Jordan
-- [ ] William
+- [X] Andy
+- [X] Frances
+- [X] Irene
+- [X] John*
+- [X] Jordan
+- [X] William
 
 \* denotes notetaker
 
 ## Discussion Points
-- Placeholder
+- Still working on Map API integration
+- Completed QR code scanning + Hash-only is stored
+- Prioritize making UI work over style
+    - Try to mimic layout of UI elements from UI mockups
+- Each should try to test scan QR 
 
 ## Goals
-- [ ] Placeholder
+- [ ] Make UML before meeting with TA
+    - Color code based on Model, View, Controller
+- [ ] Update UI mockups (Relative Ranking)
 
 ## Assigned Tasks:
 - Andy: Placeholder
@@ -27,7 +33,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 
 
 ## Questions
-- Placeholder
+None
 
 # 2023-02-16
 ## Attendance
