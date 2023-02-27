@@ -27,6 +27,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 
 
 ## Questions
+- Placeholder
 
 # 2023-02-16
 ## Attendance
@@ -59,7 +60,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 
 
 ## Questions
-
+None
 
 # 2023-02-09
 ## Attendance
