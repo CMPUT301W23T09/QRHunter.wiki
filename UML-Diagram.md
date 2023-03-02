@@ -5,4 +5,4 @@ Please open image in new window so you can zoom in and out.
 
 Used [diagrams.net](https://www.diagrams.net/) to create UML.
 
-![CMPUT301-QRHunter-UML drawio (1)](https://user-images.githubusercontent.com/57468332/222526955-24b4ad2b-92dd-4781-b101-da8e1c486e56.png)
+![CMPUT301-QRHunter-UML drawio](https://user-images.githubusercontent.com/57468332/222527535-016db9ea-52d6-4e38-8ee9-bcee19aa3cd9.png)
