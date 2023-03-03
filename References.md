@@ -1,5 +1,5 @@
 # Citationations here!
 
 Example 
-Author:
-Source: 
+- Author:
+- Source: 
