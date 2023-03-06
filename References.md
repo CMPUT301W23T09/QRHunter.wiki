@@ -23,6 +23,12 @@ Example
 - Author: Michael Messell (https://medium.com/@mmessell)
 - License: CC BY-SA
 
+**GitHub Action for UI Testing**
+- Lets us automatically run UI tests on pull requests through GitHub actions
+- Source: https://github.com/ReactiveCircus/android-emulator-runner
+- Author: ReactiveCircus (https://github.com/ReactiveCircus)
+- License: Apache 2.0
+
 **Google CameraX API**
 - Used to let users scan QR codes and take pictures with their phone's rear camera
 - Author: Google
