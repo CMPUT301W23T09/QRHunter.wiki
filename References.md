@@ -28,3 +28,4 @@ Example
 - Author: Google
 - Source: https://developer.android.com/codelabs/camerax-getting-started#0
     - ChatGPT was used to convert Kotlin code into Java code
+- License: Apache 2.0
