@@ -1,5 +1,30 @@
-# Citationations here!
+# Citations here!
 
 Example 
 - Author:
 - Source: 
+
+**Javadoc Build Script**
+- Author: Fred (https://stackoverflow.com/users/344487/fred)
+- Source: https://stackoverflow.com/a/29164335 (2015-03-20)
+- Edited By: Rick_HK (https://twitter.com/rick3817)
+- Edited Source: https://rick38yip.medium.com/error-when-android-studio-generating-javadoc-with-gradle-script-ee5f9b16e75d (2020-06-02)
+- License: CC BY-SA
+
+**Spotless**
+- Helps auto-format our code according to [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+- Source: https://github.com/diffplug/spotless
+- Author: Diffplug (https://github.com/diffplug)
+- License: Apache 2.0
+
+**Auto-format Precommit Hook**
+- Runs spotless formatting automatically before committing source code
+- Source: https://medium.com/@mmessell/apply-spotless-formatting-with-git-pre-commit-hook-1c484ea68c34
+- Author: Michael Messell (https://medium.com/@mmessell)
+- License: CC BY-SA
+
+**Google CameraX API**
+- Used to let users scan QR codes and take pictures with their phone's rear camera
+- Author: Google
+- Source: https://developer.android.com/codelabs/camerax-getting-started#0
+    - ChatGPT was used to convert Kotlin code into Java code
