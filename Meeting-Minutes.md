@@ -1,13 +1,13 @@
 This page is dedicated to keeping track of our discussions during our weekly meetings.
 
-# 2023-03-05
+# 2023-03-06
 ## Attendance
-- [] Andy
-- [] Frances
-- [] Irene
-- [] John
-- [] Jordan
-- [] William
+- [X] Andy
+- [X] Frances
+- [X] Irene
+- [X] John
+- [X] Jordan
+- [X] William
 
 \* denotes notetaker
 
