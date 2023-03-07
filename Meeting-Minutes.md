@@ -20,6 +20,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Working on adding scanned codes to database
 - Began implementing QR code fragment showing the QR code's information
 - Discussed using an API for visual representation of QR codes
+- No longer sorting QR codes by date
 
 ## Goals
 - [ ] Fix UML relationships to be consistent
