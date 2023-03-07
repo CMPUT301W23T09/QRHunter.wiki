@@ -27,7 +27,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - [ ] Replace UI with actual data
 
 ## Assigned Tasks:
-- Andy: [#1](../../issues/1), Updating
+- Andy: [#1](../../issues/1)
 - Frances: [#3](../../issues/3), [#8](../../issues/8)
 - Irene: [#5](../../issues/5), [#15](../../issues/15), [#17](../../issues/17)
 - John: [#14](../../issues/14), [#20](../../issues/20)
