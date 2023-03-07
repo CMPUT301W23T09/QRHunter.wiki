@@ -4,7 +4,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 ## Attendance
 - [X] Andy
 - [X] Frances
-- [X] Irene
+- [X] Irene*
 - [X] John
 - [X] Jordan
 - [X] William
@@ -12,9 +12,27 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 \* denotes notetaker
 
 ## Discussion Points
+- Completed QR scanning activity and hashing of scanned codes
+- Completed displaying required information on profile page
+- Still working on Map activity
+- Working on Settings page
+- Working on ranking codes/players
+- Working on adding scanned codes to database
+- Began implementing QR code fragment showing the QR code's information
+- Discussed using an API for visual representation of QR codes
 
 ## Goals
+- [ ] Fix UML relationships to be consistent
+- [ ] Update CRC cards and storyboard mockups
+- [ ] Replace UI with actual data
 
+## Assigned Tasks:
+- Andy: [#1](../../issues/1), Updating
+- Frances: [#3](../../issues/3), [#8](../../issues/8)
+- Irene: [#5](../../issues/5), [#15](../../issues/15), [#17](../../issues/17)
+- John: [#14](../../issues/14), [#20](../../issues/20)
+- Jordan: [#2](../../issues/2)
+- William: [#7](../../issues/7), [#22](../../issues/22)
 
 # 2023-02-27
 ## Attendance
