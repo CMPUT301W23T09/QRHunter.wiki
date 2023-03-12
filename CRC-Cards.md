@@ -238,8 +238,8 @@
 | Converts scanned image into QR hash                                | Location                |
 | Generates score, name, and visual representation of QR code        | ScannerFragment         |
 | Records geolocation of QR code if user agrees                      | Photo                   |
-| Opens up ScannerLocationFragment if user agrees to record a photo  | ScannerLocationFragment |
-| Receives a photo from ScannerLocationFragment                      |                         |
+| Opens up LocationPhotoFragment if user agrees to record a photo    | LocationPhotoFragment   |
+| Receives a photo from LocationPhotoFragment                        |                         |
 | Compresses photos                                                  |                         |
 | Notifies the database to add a QR code to user account             |                         |
 
@@ -249,9 +249,9 @@
 | Stores an image                   | Player                  |
 | Stores player who took the image  | QRCode                  |
 |                                   | ScannerController       |
-|                                   | ScannerLocationFragment |
+|                                   | LocationPhotoFragment   |
 
-## ScannerLocationFragment
+## LocationPhotoFragment
 | Responsibilities                          | Collaborators     |
 | ----------------------------------------- | ----------------- |
 | Allows user to take photos                | ScannerController |
