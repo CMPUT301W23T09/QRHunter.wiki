@@ -1,8 +1,8 @@
 # WARNING: THIS IS A _DRAFT_
-Last Updated: 2022-03-02
+Last Updated: 2022-03-11
 
 Please open image in new window so you can zoom in and out.
 
 Used [diagrams.net](https://www.diagrams.net/) to create UML.
 
-![CMPUT301-QRHunter-UML drawio](https://user-images.githubusercontent.com/57468332/222527535-016db9ea-52d6-4e38-8ee9-bcee19aa3cd9.png)
+![CMPUT301-QRHunter-UML drawio (1)](https://user-images.githubusercontent.com/57468332/224526000-f04bc9b2-d1b4-4aea-94b8-6bd4bc94a835.png)
