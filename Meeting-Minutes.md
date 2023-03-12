@@ -23,7 +23,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - No longer sorting QR codes by date
 
 ## Goals
-- [ ] Fix UML relationships to be consistent
+- [X] Fix UML relationships to be consistent
 - [ ] Update CRC cards and storyboard mockups
 - [ ] Replace UI with actual data
 
@@ -54,9 +54,9 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Each should try to test scan QR 
 
 ## Goals
-- [ ] Make UML before meeting with TA
+- [X] Make UML before meeting with TA
     - Color code based on Model, View, Controller
-- [ ] Update UI mockups (Relative Ranking)
+- [X] Update UI mockups (Relative Ranking)
 
 ## Assigned Tasks:
 - Andy: Placeholder
@@ -88,8 +88,8 @@ None
 - Implemented Javadoc action to automatically update documentation whenever commits are made to the main branch
 
 ## Goals
-- [ ] Get navigation bar setup before reading week
-- [ ] Each person completes at least one user story by the end of reading week
+- [X] Get navigation bar setup before reading week
+- [X] Each person completes at least one user story by the end of reading week
 
 ## Assigned Tasks:
 - Andy: Placeholder
@@ -121,10 +121,10 @@ None
 - Set up more time for our meetings
 
 ## Goals
-- [ ] Complete CRC cards by Monday
-- [ ] Complete Storyboard by Monday
-- [ ] Review work to ensure all requirements are met
-- [ ] Plan out how to work on the next deliverable
+- [X] Complete CRC cards by Monday
+- [X] Complete Storyboard by Monday
+- [X] Review work to ensure all requirements are met
+- [X] Plan out how to work on the next deliverable
 
 ## Questions
 > Q: How is the usage of Github marked?
