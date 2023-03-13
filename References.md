@@ -50,3 +50,13 @@ Example
 - Art style used was 'Pixel Art Neutral'
 - Artist: Florian Körner (contact@florian-koerner.com)
 - License: CC BY
+
+**Mockito**
+- Mocks methods and objects in unit and intent testing
+- Source: https://site.mockito.org
+- License: MIT
+
+**Awaitility**
+- Stalls test until condition is met, especially useful in getting the really slow Github CI to pass (most of the time) on UI tests
+- Source: http://www.awaitility.org
+- License: Apache 2.0
