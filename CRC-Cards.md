@@ -131,10 +131,10 @@
 | Connects to the QR Firebase collection database                 | PlayerDatabase          |
 | Add QR codes to database                                        | PlayerProfileController |
 | Update values for a QR code in the Firestore database           | QRCode                  |
-| Read values of a QR code from Firestore database                | QRCodeDatabaseConnector |
-| Delete a QR code from Firestore database                        | LeaderboardController   |
-| Retrieve the top QR codes sorted by points in descending order  | MapController           |
-| Retrieve QR codes around a location from the database           | ScannerController       |
+| Read values of a QR code from Firestore database                | LeaderboardController   |
+| Delete a QR code from Firestore database                        | MapController           |
+| Retrieve the top QR codes sorted by points in descending order  | ScannerController       |
+| Retrieve QR codes around a location from the database           |                         |
 | Retrieve QR codes a player has scanned                          |                         |
 
 # Leaderboard
