@@ -243,6 +243,16 @@
 | Compresses photos                                                  |                         |
 | Notifies the database to add a QR code to user account             |                         |
 
+
+## Camera Controller
+| Responsibilities                                                          | Collaborators           |
+| ------------------------------------------------------------------------- | ----------------------- |
+| Allows user to scan surroundings for a QR code                            | QRCodeFragment          |
+| Displays result upon successful scan                                      | ScannerController       |
+| Allows user to choose whether to upload a location photo                  | NavigationBarFragment   |
+| Allows user to choose whether to their record location                    | NavigationBarController |
+| Contains the NavigationBarFragment to allow swapping to other activities  |                         |
+
 ## Photo
 | Responsibilities                  | Collaborators           |
 | --------------------------------- | ----------------------- |
