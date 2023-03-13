@@ -19,3 +19,4 @@
 - [Project Part 2 Feedback](https://github.com/CMPUT301W23T09/QRHunter/wiki/Project-Part-2-feedback)
 - [Javadocs](https://cmput301w23t09.github.io/QRHunter)
 - [UML Diagram](https://github.com/CMPUT301W23T09/QRHunter/wiki/UML-Diagram)
+See Project Part 2 Deliverable links for updated UI Mockups & Storyboard, and updated CRC cards
