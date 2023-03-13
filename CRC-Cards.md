@@ -150,18 +150,14 @@
 |                                                                           | NavigationBarController |
 *ranking refers to highest total points, number of QR codes scanned, or top-scoring QR code
 
-## PlayerLeaderboard
+## Leaderboard
 | Responsibilities                                                | Collaborators         |
 | --------------------------------------------------------------- | --------------------- |
 | Stores a list of players and their ranking in descending order  | Player                |
 | Retrieve a player's ranking                                     | LeaderboardFragment   |
-|                                                                 | LeaderboardController |
-
-## QRLeaderboard
-| Responsibilities                                                | Collaborators         |
-| --------------------------------------------------------------- | --------------------- |
-| Stores a list of QRCodes and their ranking in descending order  | QRCode                |
-| Retrieve a QRCode's ranking                                     | LeaderboardFragment   |
+| Stores a list of QRCodes and their ranking in descending order  | LeaderboardController |
+| Retrieve a QRCode's ranking                                     | QRCode                |
+|                                                                 | LeaderboardFragment   |
 |                                                                 | LeaderboardController |
 
 ## LeaderboardController
@@ -245,13 +241,14 @@
 
 
 ## Camera Controller
-| Responsibilities                                                          | Collaborators           |
-| ------------------------------------------------------------------------- | ----------------------- |
-| Starts the camera                                                         |Camera Scanner Controller|                 
-| Displays live Camera feed on the screen of the device                     |                         |
-| Manages Camera preview and Capture                                        |                         |
-| Shuts down the camera when it's no longer needed.                         |                         |
-  
+| Responsibilities                                                          | Collaborators               |
+| ------------------------------------------------------------------------- | -----------------------     |
+| Starts the camera                                                         |Camera Scanner Controller    |                 
+| Displays live Camera feed on the screen of the device                     |CameraLocationPhotoController|
+| Manages Camera preview                                                    |                             |
+| Manages location Capture and QR code scan                                 |                             |
+| Shuts down the camera when it's no longer needed.   
+ 
 ## Camera Scanner Controller
 | Responsibilities                          | Collaborators     |
 | ----------------------------------------- | ----------------- |
@@ -277,7 +274,7 @@
 | Responsibilities                          | Collaborators         |
 | ----------------------------------------- | --------------------- |
 | Enables Camera to take location photos    | Camera Controller     |
-|                                           | LocationPhotoFragment |
+| Binds Camera to LocationPhoto Fragment    | LocationPhotoFragment |
 |                                           | Location              |
 
 
