@@ -247,11 +247,16 @@
 ## Camera Controller
 | Responsibilities                                                          | Collaborators           |
 | ------------------------------------------------------------------------- | ----------------------- |
-| Starts the camera                                                         | Photo                   |
-| Displays live Camera feed on the screen of the device                     | Location                |
+| Starts the camera                                                         |Camera Scanner Controller|                 
+| Displays live Camera feed on the screen of the device                     |                         |
 | Manages Camera preview and capture                                        |                         |
 | Shuts down the camera when it's no longer needed.                         |                         |
   
+## Camera Scanner Controller
+| Responsibilities                          | Collaborators     |
+| ----------------------------------------- | ----------------- |
+| Enables camera to scan for QR codes       | ScannerController |
+|                                           | Camera Controller |             
 
 ## Photo
 | Responsibilities                  | Collaborators           |
@@ -266,6 +271,15 @@
 | ----------------------------------------- | ----------------- |
 | Allows user to take photos                | ScannerController |
 | Returns taken photo to ScannerController  | Photo             |
+
+
+## CameraLocationPhotoController
+| Responsibilities                          | Collaborators         |
+| ----------------------------------------- | --------------------- |
+| Enables Camera to take location photos    | Camera Controller     |
+|                                           | LocationPhotoFragment |
+|                                           | Location              |
+
 
 # NavigationBar
 
