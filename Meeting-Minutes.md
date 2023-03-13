@@ -143,9 +143,15 @@ None
 \* denotes notetaker
 
 ## Discussion Points
+- General overview of the QR code Project
+- Demo preparations
 
 ## Goals
+- [] consistent future integrations
+- [] more UI tests
+- [] finish up  uncompleted project tasks
 
 ## Questions
+none
 
 
