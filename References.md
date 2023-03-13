@@ -35,3 +35,11 @@ Example
 - Source: https://developer.android.com/codelabs/camerax-getting-started#0
     - ChatGPT was used to convert Kotlin code into Java code
 - License: Apache 2.0
+
+**Google maps and places API and library**
+- Source: https://developers.google.com/maps/documentation/places/android-sdk/config
+- Author: Google
+- License: Apache 2.0
+- Source: https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient
+- Author: Google
+- License: Apache 2.0
