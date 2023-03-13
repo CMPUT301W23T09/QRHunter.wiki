@@ -10,17 +10,19 @@ Used Figma to create UI mockups along with:
 <img width="360" alt="Landing Screen" src="https://user-images.githubusercontent.com/57468332/218338188-99f2b6c6-b5f3-4c22-bb04-1e6b997ea2ce.png">
 
 # Home Screen (Scan QR)
-<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/57468332/218355637-7d6faf24-bdd0-404a-bb32-fe404a97cb8f.png">
+<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/57468332/224641591-dfb31495-466c-4581-abb3-c26e7644c31b.png">
 
 # My Profile
-<img width="1160" alt="My Profile" src="https://user-images.githubusercontent.com/57468332/218338211-c0b0ceb6-2c59-4705-840d-8b863788615c.png">
+<img width="1160" alt="My Profile" src="https://user-images.githubusercontent.com/57468332/224641624-700c0c69-d722-4c57-9be2-1c17166e3092.png">
+
 
 # Selected Code
-<img width="2360" alt="Selected Code" src="https://user-images.githubusercontent.com/57468332/218338217-3f707131-70d9-4a13-a2ed-c3e3565e845c.png">
+<img width="2360" alt="Selected Code" src="https://user-images.githubusercontent.com/57468332/224641641-64c2762b-8284-4101-9882-b9a177293a60.png">
 
 # Social
-<img width="3960" alt="Social" src="https://user-images.githubusercontent.com/57468332/218338232-15da142f-eae3-43fa-aa82-f8949f5465a3.png">
+<img width="4368" alt="Social" src="https://user-images.githubusercontent.com/57468332/224641703-5d63027d-1fd8-4264-842c-a280ece2301c.png">
+
 
 # QR Finder (Map)
-<img width="1162" alt="QR Finder (Map)" src="https://user-images.githubusercontent.com/57468332/218338240-cf543238-ad0b-423c-9b09-6ec1b23f07a5.png">
+<img width="1162" alt="QR Finder (Map)" src="https://user-images.githubusercontent.com/57468332/224641735-a25333c5-ca2d-4c53-a370-cfa51d96c791.png">
 
