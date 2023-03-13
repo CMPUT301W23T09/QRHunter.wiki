@@ -247,11 +247,11 @@
 ## Camera Controller
 | Responsibilities                                                          | Collaborators           |
 | ------------------------------------------------------------------------- | ----------------------- |
-| Allows user to scan surroundings for a QR code                            | QRCodeFragment          |
-| Displays result upon successful scan                                      | ScannerController       |
-| Allows user to choose whether to upload a location photo                  | NavigationBarFragment   |
-| Allows user to choose whether to their record location                    | NavigationBarController |
-| Contains the NavigationBarFragment to allow swapping to other activities  |                         |
+| Starts the camera                                                         | Photo                   |
+| Displays live Camera feed on the screen of the device                     | Location                |
+| Manages Camera preview and capture                                        |                         |
+| Shuts down the camera when it's no longer needed.                         |                         |
+  
 
 ## Photo
 | Responsibilities                  | Collaborators           |
