@@ -249,7 +249,7 @@
 | ------------------------------------------------------------------------- | ----------------------- |
 | Starts the camera                                                         |Camera Scanner Controller|                 
 | Displays live Camera feed on the screen of the device                     |                         |
-| Manages Camera preview and capture                                        |                         |
+| Manages Camera preview and Capture                                        |                         |
 | Shuts down the camera when it's no longer needed.                         |                         |
   
 ## Camera Scanner Controller
