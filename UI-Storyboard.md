@@ -29,7 +29,7 @@ Used Figma to create storyboard diagrams along with:
 <img width="2274" alt="Viewing the Leaderboard" src="https://user-images.githubusercontent.com/104605803/224822120-3efb9c72-0fb1-40e2-bda3-cbc08aa08fbc.png">
 
 # Browsing Leaderboard QR Codes
-<img width="1793" alt="Browsing Leaderboard QR Codes" src="https://user-images.githubusercontent.com/104605803/224822141-f2bb44d0-de07-4e72-bb06-d71ded02eb57.png">
+<img width="1793" alt="Browsing Leaderboard QR Codes" src="https://user-images.githubusercontent.com/104605803/224822638-a3da66e3-7dd0-43b1-a21b-717a94e6519c.png">
 
 # Searching and Viewing Other Player Profiles
 <img width="3282" alt="Searching and Viewing Other Player Profiles" src="https://user-images.githubusercontent.com/104605803/224822173-f0d59a6e-9528-4370-801d-ab3df2f7af89.png">
