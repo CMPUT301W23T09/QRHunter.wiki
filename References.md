@@ -42,3 +42,11 @@ Example
 - Source: https://developers.google.com/maps/documentation/places/android-sdk/current-place-tutorial
 - Author: Google
 - License: Apache 2.0
+
+**DiceBear**
+- Used to generate the visual representation of the QR code
+- Source: https://www.dicebear.com
+- License: MIT
+- Art style used was 'Pixel Art Neutral'
+- Artist: Florian Körner (contact@florian-koerner.com)
+- License: CC BY
