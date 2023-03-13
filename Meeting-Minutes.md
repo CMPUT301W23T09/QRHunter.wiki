@@ -129,3 +129,23 @@ None
 ## Questions
 > Q: How is the usage of Github marked?
 > A: Via meeting minutes/commits
+
+
+# 2023-03-13
+## Attendance
+- [X] Andy
+- [X] Frances
+- [X] Irene*
+- [X] John
+- [X] Jordan
+- [X] William
+
+\* denotes notetaker
+
+## Discussion Points
+
+## Goals
+
+## Questions
+
+
