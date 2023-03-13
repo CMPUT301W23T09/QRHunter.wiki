@@ -43,3 +43,6 @@ Example
 - Source: https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient
 - Author: Google
 - License: Apache 2.0
+- Source: https://developers.google.com/maps/documentation/places/android-sdk/current-place-tutorial
+- Author: Google
+- License: Apache 2.0
