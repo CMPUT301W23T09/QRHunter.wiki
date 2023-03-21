@@ -22,12 +22,12 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Check in on Saturday the 25th
 
 ## Assigned Tasks:
-- Andy: [#21](../../issues/21) [#12](../../issues/12) [#6](../../issues/6) [#4](../../issues/4)
-- Frances: [#9](../../issues/9)
-- Irene: [#23](../../issues/25)
-- John: [#19](../../issues/19)
-- Jordan: [#2](../../issues/2)
-- William: [#10](../../issues/10), [#12](../../issues/12)
+- Andy: [#21](../issues/21) [#12](../issues/12) [#6](../issues/6) [#4](../issues/4)
+- Frances: [#9](../issues/9)
+- Irene: [#23](../issues/25)
+- John: [#19](../issues/19)
+- Jordan: [#2](../issues/2)
+- William: [#10](../issues/10), [#12](../issues/12)
 
 # 2023-03-06
 ## Attendance
