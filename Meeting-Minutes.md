@@ -16,6 +16,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Discussed timeline of project
 - Planning on refactoring various fragments to ease development for user stories moving forward
 - Discussed need for actual UI library (Material2)
+- Fog of War for searching for QRCodes by location (that aren't close to you)
 
 ## Goals
 - Complete assigned user stories by Wednesday 29th
