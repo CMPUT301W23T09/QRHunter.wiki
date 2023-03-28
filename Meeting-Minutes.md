@@ -1,4 +1,32 @@
 This page is dedicated to keeping track of our discussions during our weekly meetings.
+# 2023-03-27
+## Attendance
+- [x] Andy
+- [x] Frances
+- [x] Irene
+- [x] John
+- [x] Jordan
+- [x] William*
+
+\* denotes notetaker
+
+## Discussion Points
+- Practice presentation next Monday in Rutherford
+- Meeting up again virtually on Saturday April 1st
+- Prepare before the lab to ensure our devices are compatible
+
+## Goals
+- Complete assigned user stories by Wednesday 29th
+- Check in on Saturday April 1st
+- Complete script and presentation plan by Sunday April 2nd
+
+## Assigned Tasks:
+- Andy: [#21](../issues/21) [#4](../issues/4)
+- Frances: [#9](../issues/9)
+- Irene: [#23](../issues/25)
+- John: [#19](../issues/19)
+- Jordan: [#2](../issues/2)
+- William: Updating UI
 
 # 2023-03-20
 ## Attendance
@@ -23,12 +51,12 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Check in on Saturday the 25th
 
 ## Assigned Tasks:
-- Andy: [#21](../issues/21) [#12](../issues/12) [#6](../issues/6) [#4](../issues/4)
+- Andy: [#21](../issues/21) [#4](../issues/4)
 - Frances: [#9](../issues/9)
 - Irene: [#23](../issues/25)
 - John: [#19](../issues/19)
 - Jordan: [#2](../issues/2)
-- William: [#10](../issues/10), [#12](../issues/12)
+- William: [#10](../issues/10), [#12](../issues/12) [#6](../issues/6)
 
 # 2023-03-06
 ## Attendance
