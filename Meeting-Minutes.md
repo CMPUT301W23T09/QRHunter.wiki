@@ -26,7 +26,7 @@ This page is dedicated to keeping track of our discussions during our weekly mee
 - Irene: [#23](../issues/25)
 - John: [#19](../issues/19)
 - Jordan: [#2](../issues/2)
-- William: Updating UI
+- William: [#21](../issues/21)
 
 # 2023-03-20
 ## Attendance
