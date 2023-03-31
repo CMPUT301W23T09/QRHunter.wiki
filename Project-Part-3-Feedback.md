@@ -12,4 +12,12 @@
 - From an HCI perspective make sure the user knows how to click the top QR estimation. Or just make it a proper pop-up the user can click to see their estimation
 - For the UI, try to use a framework so that the UI looks professional
 
-
+## Project Presentation Advice
+- Vocals should be clear.
+- Every group member should present.
+- If we are presenting two screens, we need to tell the audience when we navigate between the screens and why(i.e. tell the audience which user story we are finished presenting and which user story we are moving on to).
+- The focus of the presentation should be on marketing. Technical details should be saved for the question period.
+- Show the most important features of the app. Extra features not detailed in user stories should be shown at the end only if there is time.
+- Maintain a clear order of the user stories being presented.
+- The presentation should be engaging (we will be marked on engagement with audience)
+- The estimation of ranking user story is very important, we should explicitly tell the audience where we estimate the rank and present it.
