@@ -187,11 +187,11 @@
 
 # Map
 
-## Location
+## QRLocation
 | Responsibilities                | Collaborators     |
 | ------------------------------- | ----------------- |
 | Stores geolocation coordinates  | QRCode            |
-|                                 | MapFragment       |
+| Stores region                   | MapFragment       |
 |                                 | MapController     |
 |                                 | ScannerController |
 
@@ -262,7 +262,7 @@
 | Enables camera to scan for QR codes       | ScannerController |
 |                                           | Camera Controller |             
 
-## Photo
+## LocationPhoto
 | Responsibilities                  | Collaborators           |
 | --------------------------------- | ----------------------- |
 | Stores an image                   | Player                  |
