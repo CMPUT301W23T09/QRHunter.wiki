@@ -173,10 +173,17 @@
 # Comment
 
 ## Comment
-| Responsibilities                         | Collaborators |
-| ---------------------------------------- | ------------- |
-| Stores string comment of a player        | Player        |
-| Stores the player that made the comment  | QRCode        |
+| Responsibilities                                       | Collaborators |
+| ------------------------------------------------------ | ------------- |
+| Stores string comment of a player                      | Player        |
+| Stores the username of the player who made the comment | QRCode        |
+| Stores the id of the player who made the comment       | |
+
+## CommentController
+| Responsibilities                          | Collaborators |
+| ----------------------------------------- | ------------- |
+| Stores list of comments                   | Comment       |
+| Notify QRCodeFragment to display comments | QRCodeFragment|
 
 # Map
 
