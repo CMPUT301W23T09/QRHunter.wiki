@@ -24,6 +24,7 @@
 |                                        | Comment                   |
 |                                        | Photo                     |
 |                                        | GameController            |
+| | VisualFetcher |
 
 ## PlayerProfileFragment
 | Responsibilities                                                                    | Collaborators               |
@@ -92,6 +93,7 @@
 |                                                  | MapFragment               |
 |                                                  | QRCodeLocalSearchFragment |
 |                                                  | ScannerController         |
+| | VisualFetcher |
 
 ## QRCodeFragment
 | Responsibilities                                                 | Collaborators         |
@@ -332,6 +334,8 @@
 | Notify MainActivity to display error messages, if any errors occur | MainActivity   |
 |                                                                 | GameActivity   |
 
+# General
+
 ## GameActivity
 | Responsibilities                                    | Collaborators         |
 | --------------------------------------------------- | --------------------- |
@@ -344,3 +348,10 @@
 | -------------------------------------------------------------------- | ----------------------- |
 | Notify GameActivity to change the content displayed on screen  | GameActivity            |
 | | NavigationBarController |
+
+## VisualFetcher
+| Responsibilities                                                     | Collaborators           |
+| -------------------------------------------------------------------- | ----------------------- |
+| Receives a unique string to generate a image(unique to the string) from  | QRCode |
+| Connects to a visual generator API | Player |
+| Retrieves visual data generated from API | |
