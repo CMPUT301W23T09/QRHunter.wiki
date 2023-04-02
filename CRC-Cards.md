@@ -25,6 +25,7 @@
 |                                        | Photo                     |
 |                                        | GameController            |
 | | VisualFetcher |
+| | SearchQueryEntry
 
 ## PlayerProfileFragment
 | Responsibilities                                                                    | Collaborators               |
@@ -157,6 +158,7 @@
 | Retrieve a QRCode's ranking                                     | QRCode                |
 |                                                                 | LeaderboardFragment   |
 |                                                                 | LeaderboardController |
+| | PlayerSearchController |
 
 ## LeaderboardController
 | Responsibilities                                        | Collaborators       |
@@ -166,32 +168,38 @@
 | Get estimate of user’s rank for each ranking system     | LeaderboardFragment |
 | Store estimate of user’s rank for each ranking system   | PlayerLeaderboard   |
 | Store currently selected ranking                        | QRLeaderboard       |
-| Notify LeaderboardFragment to display selected ranking  |                     |
+| Notify LeaderboardFragment to display selected ranking  | LeaderboardSettingsFragment |
 
 ## LeaderboardSettingsFragment
 | Responsibilities | Collaborators |
 | -------------- | -------- |
-|         |        |
+| Displays filter options for leaderboards | LeaderboardController |
+| Notify LeaderboardController to filter leaderboards by filter options |  |
 
 ## PlayerSearchFragment
 | Responsibilities | Collaborators |
 | -------------- | -------- |
-|         |        |
+| Receives search results of player search from PlayerSearchController | PlayerSearchController |
+| Displays search results of player search | SearchQueryEntryController |
 
 ## PlayerSearchController
 | Responsabilities | Collaborators |
 | ---------------- | ---------- |
-|       |      |
+| Handles navigating between PlayerSearchFragment and LeaderboardFragment | PlayerSearchFragment |
+| Searches for players that match the query | LeaderboardFragment |
+| Notify PlayerSearchFragment to display search results | |
 
 ## SearchQueryEntry
 | Responsibilities | Collaborators |
 | -------------- | -------- |
-|         |        |
+| Stores the name, device ID, and player that corresponds to the entry | Player |
+| | SearchQueryEntryController |
 
 ## SearchQueryEntryController
 | Responsibilities | Collaborators |
 | -------------- | -------- |
-|         |        |
+| Stores a list of SearchQueryEntry | SearchQueryEntry |
+| | PlayerSearchFragment |
 
 # Comment
 
