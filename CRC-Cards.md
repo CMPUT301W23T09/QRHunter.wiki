@@ -28,10 +28,9 @@
 ## PlayerProfileFragment
 | Responsibilities                                                                    | Collaborators               |
 | ----------------------------------------------------------------------------------- | --------------------------- |
-| Displays the amount of QR codes the profile's player has scanned and their ranking  | NavigationBarFragment       |
+| Displays the amount of QR codes the profile's player has scanned and their ranking  | PlayerProfileController     |
 | Displays the amount of points the profile's player has and their ranking            | PlayerEditAccountFragment   |
 | Displays the worth of the top QR code the profile's player and it's ranking         | QRCodeFragment              |
-| Contains the NavigationBarFragment to allow swapping to other activities            | PlayerProfileController     |
 | Contains the QRCodeListFragment to display the QR codes of the player               | QRCodeListFragment          |
 | Allow user to switch to PlayerEditAccountFragment                                   | PlayerSearchResultsFragment |
 
@@ -61,7 +60,6 @@
 | Allows searching of players                                                | PlayerProfileFragment         |
 | Displays search results matching the searched username                     | PlayerSearchFragment          |
 | Allows users to select a player search item and navigate to their profile  | PlayerSearchResultsController |
-| Contains the NavigationBarFragment to allow swapping to other activities   | NavigationBarFragment         |
 
 ## PlayerSearchFragment
 | Responsibilities                                                  | Collaborators                 |
@@ -144,10 +142,8 @@
 | ------------------------------------------------------------------------- | ----------------------- |
 | Allows user to select which ranking they want to see                      | PlayerSearchFragment    |
 | Displays top players of the ranking                                       | LeaderboardController   |
-| Display estimate of user’s rank in each ranking using the Leaderboard     | NavigationBarFragment   |
+| Display estimate of user’s rank in each ranking using the Leaderboard     | QRLeaderboard           |
 | Contains the PlayerSearchFragment to switch to searching for players      | PlayerLeaderboard       |
-| Contains the NavigationBarFragment to allow swapping to other activities  | QRLeaderboard           |
-|                                                                           | NavigationBarController |
 *ranking refers to highest total points, number of QR codes scanned, or top-scoring QR code
 
 ## Leaderboard
@@ -200,11 +196,9 @@
 | ------------------------------------------------------------------------- | ------------------------- |
 | Displays local map based on user location                                 | QRCode                    |
 | Displays pins of QR codes                                                 | QRCodeFragment            |
-| Contains the NavigationBarFragment to allow swapping to other activities  | Location                  |
 | Allows the user to search for local QR codes                              | MapController             |
-| QR codes can be clicked to open the QRCodeFragment                        | NavigationBarFragment     |
-|                                                                           | QRCodeLocalSearchFragment |
-|                                                                           | NavigationBarController   |
+| QR codes can be clicked to open the QRCodeFragment                        | QRCodeLocalSearchFragment |
+|                                                                           | QRLocation                |
 
 ## QRCodeLocalSearchFragment
 | Responsibilities         | Collaborators |
@@ -229,9 +223,8 @@
 | ------------------------------------------------------------------------- | ----------------------- |
 | Allows user to scan surroundings for a QR code                            | QRCodeFragment          |
 | Displays result upon successful scan                                      | ScannerController       |
-| Allows user to choose whether to upload a location photo                  | NavigationBarFragment   |
-| Allows user to choose whether to their record location                    | NavigationBarController |
-| Contains the NavigationBarFragment to allow swapping to other activities  |                         |
+| Allows user to choose whether to upload a location photo                  |                         |
+| Allows user to choose whether to their record location                    |                         |
 
 ## ScannerController
 | Responsibilities                                                   | Collaborators           |
@@ -290,20 +283,12 @@
 ## NavigationBarFragment
 | Responsibilities                                                        | Collaborators               |
 | ----------------------------------------------------------------------- | --------------------------- |
-| Displays Scan QR, My Profile, QR Finder, & Social as clickable options  | PlayerProfileFragment       |
-|                                                                         | PlayerSearchResultsFragment |
-|                                                                         | LeaderboardFragment         |
-|                                                                         | MapFragment                 |
-|                                                                         | ScannerFragment             |
-|                                                                         | GameActivity                |
+| Displays Scan QR, My Profile, QR Finder, & Social as clickable options  | GameActivity                |
 
 ## NavigationBarController
 | Responsibilities                                                 | Collaborators       |
 | ---------------------------------------------------------------- | ------------------- |
-| Allows changing the current fragment to the other game screens.  | LeaderboardFragment |
-|                                                                  | MapFragment         |
-|                                                                  | ScannerFragment     |
-|                                                                  | ProfileActivity     |
+| Allows changing the current fragment to the other game screens.  | GameController      |
 
 # Landing
 
@@ -325,10 +310,11 @@
 | Responsibilities                                    | Collaborators         |
 | --------------------------------------------------- | --------------------- |
 | Contains navigation bar                             | NavigationBarFragment |
-| Can switch between various QRHunter page fragments  | GameController        |
+| Shows current fragment on screen                    | GameController        |
 |                                                     | MainController        |
 
 ## GameController
-| Responsibilities                                                     | Collaborators |
-| -------------------------------------------------------------------- | ------------- |
-| Control the content to be displayed on screen in the GameController  | GameActivity  |
+| Responsibilities                                                     | Collaborators           |
+| -------------------------------------------------------------------- | ----------------------- |
+| Control the content to be displayed on screen in the GameController  | GameActivity            |
+|                                                                      | NavigationBarController |
