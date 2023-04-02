@@ -18,11 +18,11 @@
 | Contains a unique username             | MainActivity     |
 | Contains contact information           | QRCode                    |
 | Contains the player's scanned QRCodes  | PlayerEditAccountFragment |
-|                                        | QRCodeListController      |
+| Contains the profile photo of the player  | QRCodeListController      |
 |                                        | PlayerLeaderboard         |
 |                                        | LeaderboardController     |
 |                                        | Comment                   |
-|                                        | Photo                     |
+|                                        | LocationPhoto                     |
 |                                        | GameController            |
 | | VisualFetcher |
 | | SearchQueryEntry
@@ -82,9 +82,9 @@
 ## QRCode
 | Responsibilities                                 | Collaborators             |
 | ------------------------------------------------ | ------------------------- |
-| Stores location of QR code                       | Player                    |
-| Stores photos of QR code                         | Location                  |
-| Stores the hash value of the QR code             | Photo                     |
+| Stores locations of QR code                       | Player                    |
+| Stores photos of QR code                         | QRLocation                  |
+| Stores the hash value of the QR code             | LocationPhoto                     |
 | Stores the name of the QR code                   | Comment                   |
 | Stores the visual representation of the QR code  | QRCodeFragment            |
 | Stores the score of the QR code                  | QRCodeListFragment        |
@@ -135,7 +135,7 @@
 | Read values of a QR code from Firestore database                | LeaderboardController   |
 | Delete a QR code from Firestore database                        | MapController           |
 | Retrieve the top QR codes sorted by points in descending order  | ScannerController       |
-| Retrieve QR codes around a location from the database           |                         |
+| Retrieve QR codes near a location from the database           |                         |
 | Retrieve QR codes a player has scanned                          |                         |
 
 # Leaderboard
@@ -192,8 +192,9 @@
 ## SearchQueryEntry
 | Responsibilities | Collaborators |
 | -------------- | -------- |
-| Stores the name, device ID, and player that corresponds to the entry | Player |
-| | SearchQueryEntryController |
+| Stores the player that corresponds to the entry | Player |
+| Stores the name of the player | SearchQueryEntryController |
+| Stores the device ID of the player | |
 
 ## SearchQueryEntryController
 | Responsibilities | Collaborators |
@@ -233,7 +234,7 @@
 | Displays pins of QR codes                                                 | QRCodeFragment            |
 | Allows the user to search for local QR codes                              | MapController             |
 | QR codes can be clicked to open the QRCodeFragment                        | QRCodeLocalSearchFragment |
-|                                                                           | QRLocation                |
+|                                                                           |                |
 
 ## QRCodeLocalSearchFragment
 | Responsibilities         | Collaborators |
@@ -246,7 +247,7 @@
 | Responsibilities                                              | Collaborators             |
 | ------------------------------------------------------------- | ------------------------- |
 | Gets user’s current location                                  | QRCodeDatabase            |
-| Gets local map from current location                          | Location                  |
+| Gets local map from current location                          | QRLocation                  |
 | Gets QR codes in local area                                   | MapFragment               |
 | Sends local map to MapFragment for display                    | QRCodeLocalSearchFragment |
 | Sends location of nearby QR codes to MapFragment for display  |                           |
@@ -266,16 +267,16 @@
 | ------------------------------------------------------------------ | ----------------------- |
 | Allows user to take photos                                         | QRCode                  |
 | Detects QR code from scan                                          | QRCodeDatabase          |
-| Converts scanned image into QR hash                                | Location                |
+| Converts scanned image into QR hash                                | LocationPhotoFragment   |
 | Generates score, name, and visual representation of QR code        | ScannerFragment         |
-| Records geolocation of QR code if user agrees                      | Photo                   |
-| Opens up LocationPhotoFragment if user agrees to record a photo    | LocationPhotoFragment   |
+| Records geolocation of QR code if user agrees                      | LocationPhoto                   |
+| Opens up LocationPhotoFragment if user agrees to record a photo    | QRLocation |
 | Receives a photo from LocationPhotoFragment                        |                         |
 | Compresses photos                                                  |                         |
 | Notifies the database to add a QR code to user account             |                         |
 
 
-## Camera Controller
+## CameraController
 | Responsibilities                                                          | Collaborators               |
 | ------------------------------------------------------------------------- | -----------------------     |
 | Starts the camera                                                         |Camera Scanner Controller    |                 
@@ -284,7 +285,7 @@
 | Manages location Capture and QR code scan                                 |                             |
 | Shuts down the camera when it's no longer needed.   
  
-## Camera Scanner Controller
+## CameraScannerController
 | Responsibilities                          | Collaborators     |
 | ----------------------------------------- | ----------------- |
 | Enables camera to scan for QR codes       | ScannerController |
@@ -302,7 +303,7 @@
 | Responsibilities                          | Collaborators     |
 | ----------------------------------------- | ----------------- |
 | Allows user to take photos                | ScannerController |
-| Returns taken photo to ScannerController  | Photo             |
+| Returns taken photo to ScannerController  | LocationPhoto             |
 
 
 ## CameraLocationPhotoController
@@ -310,7 +311,6 @@
 | ----------------------------------------- | --------------------- |
 | Enables Camera to take location photos    | Camera Controller     |
 | Binds Camera to LocationPhoto Fragment    | LocationPhotoFragment |
-|                                           | Location              |
 
 
 # NavigationBar
