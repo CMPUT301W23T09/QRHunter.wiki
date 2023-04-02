@@ -92,7 +92,7 @@
 | Store players that scanned this code             | QRCodeDatabase            |
 |                                                  | QRLeaderboard             |
 |                                                  | MapFragment               |
-|                                                  | QRCodeLocalSearchFragment |
+|                                                  | QRCodeSearchFragment |
 |                                                  | ScannerController         |
 | | VisualFetcher |
 
@@ -135,7 +135,7 @@
 | Read values of a QR code from Firestore database                | LeaderboardController   |
 | Delete a QR code from Firestore database                        | MapController           |
 | Retrieve the top QR codes sorted by points in descending order  | ScannerController       |
-| Retrieve QR codes near a location from the database           |                         |
+| Retrieve QR codes near a location from the database           | QRCodeSearchController    |
 | Retrieve QR codes a player has scanned                          |                         |
 
 # Leaderboard
@@ -145,8 +145,10 @@
 | ------------------------------------------------------------------------- | ----------------------- |
 | Allows user to select which ranking they want to see                      | PlayerSearchFragment    |
 | Displays top players of the ranking                                       | LeaderboardController   |
-| Display estimate of user’s rank in each ranking using the Leaderboard     | QRLeaderboard           |
-| Contains the PlayerSearchFragment to switch to searching for players      | PlayerLeaderboard       |
+| Displays estimate of user’s rank in each ranking using the Leaderboard     | QRLeaderboard           |
+| Displays a search bar for searching for players   | PlayerLeaderboard       |
+| | PlayerSearchController |
+| Displays a 
 *ranking refers to highest total points, number of QR codes scanned, or top-scoring QR code
 
 ## Leaderboard
@@ -158,7 +160,6 @@
 | Retrieve a QRCode's ranking                                     | QRCode                |
 |                                                                 | LeaderboardFragment   |
 |                                                                 | LeaderboardController |
-| | PlayerSearchController |
 
 ## LeaderboardController
 | Responsibilities                                        | Collaborators       |
@@ -186,7 +187,8 @@
 | Responsabilities | Collaborators |
 | ---------------- | ---------- |
 | Handles navigating between PlayerSearchFragment and LeaderboardFragment | PlayerSearchFragment |
-| Searches for players that match the query | LeaderboardFragment |
+| Receives the player search query from LeaderboardFragment | LeaderboardFragment |
+| Searches for players that match the query | |
 | Notify PlayerSearchFragment to display search results | |
 
 ## SearchQueryEntry
@@ -230,18 +232,10 @@
 ## MapFragment
 | Responsibilities                                                          | Collaborators             |
 | ------------------------------------------------------------------------- | ------------------------- |
-| Displays local map based on user location                                 | QRCode                    |
-| Displays pins of QR codes                                                 | QRCodeFragment            |
-| Allows the user to search for local QR codes                              | MapController             |
-| QR codes can be clicked to open the QRCodeFragment                        | QRCodeLocalSearchFragment |
-|                                                                           |                |
-
-## QRCodeLocalSearchFragment
-| Responsibilities         | Collaborators |
-| ------------------------ | ------------- |
-| Display nearby QR codes  | QRCode        |
-|                          | MapFragment   |
-|                          | MapController |
+| Displays local map based on user location                                 | MapController |
+| Displays pins of QR codes                                                 | QRCodeSearchController |
+| Displays a button to search for nearby QR codes                           |             |
+| Displays a search bar to search for qr codes by coordinates/address | |
 
 ## MapController
 | Responsibilities                                              | Collaborators             |
@@ -249,8 +243,21 @@
 | Gets user’s current location                                  | QRCodeDatabase            |
 | Gets local map from current location                          | QRLocation                  |
 | Gets QR codes in local area                                   | MapFragment               |
-| Sends local map to MapFragment for display                    | QRCodeLocalSearchFragment |
-| Sends location of nearby QR codes to MapFragment for display  |                           |
+| Sends local map to MapFragment for display                    | QRCodeSearchResultFragment |
+| Sends location of nearby QR codes to MapFragment for display  | QRCodeFragment |
+| Open up a corresponding QRCodeFragment when location markers are clicked |  |
+
+## QRCodeSearchResultFragment
+| Responsibilities         | Collaborators |
+| ------------------------ | ------------- |
+| Display the results of a QR code search | QRCodeSearchController |
+
+## QRCodeSearchController
+| Responsibilities         | Collaborators |
+| ------------------------ | ------------- |
+| Get a search query from MapFragment | MapFragment |
+| Search for qr codes near a location | QRCodeDatabase |
+| Opens up a QRCodeSearchResultFragment corresponding to the search results | QRCodeSearchResultFragment |
 
 # Scanner & Photo
 
