@@ -166,6 +166,31 @@
 | Store currently selected ranking                        | QRLeaderboard       |
 | Notify LeaderboardFragment to display selected ranking  |                     |
 
+## LeaderboardSettingsFragment
+| Responsibilities | Collaborators |
+| -------------- | -------- |
+|         |        |
+
+## PlayerSearchFragment
+| Responsibilities | Collaborators |
+| -------------- | -------- |
+|         |        |
+
+## PlayerSearchController
+| Responsabilities | Collaborators |
+| ---------------- | ---------- |
+|       |      |
+
+## SearchQueryEntry
+| Responsibilities | Collaborators |
+| -------------- | -------- |
+|         |        |
+
+## SearchQueryEntryController
+| Responsibilities | Collaborators |
+| -------------- | -------- |
+|         |        |
+
 # Comment
 
 ## Comment
@@ -288,14 +313,15 @@
 ## NavigationBarController
 | Responsibilities                                                 | Collaborators       |
 | ---------------------------------------------------------------- | ------------------- |
-| Allows changing the current fragment to the other game screens.  | GameController      |
+| Notify GameController to change the current fragment | GameController      |
 
 # Landing
 
 ## MainActivity
 | Responsibilities                                                   | Collaborators  |
 | ------------------------------------------------------------------ | -------------- |
-| Allow users to register and enter their username and contact info  | MainController |
+| Shows registration page with entries for username and contact info  | MainController |
+| Notify MainController to process registration info | |
 | Displays registration error messages                               |                |
 
 ## MainController
@@ -303,18 +329,18 @@
 | --------------------------------------------------------------- | -------------- |
 | Navigates to GameActivity if player has already registered      | PlayerDatabase |
 | Processes registation details and ensures usernames are unique  | Player         |
-|                                                                 | MainActivity   |
+| Notify MainActivity to display error messages, if any errors occur | MainActivity   |
 |                                                                 | GameActivity   |
 
 ## GameActivity
 | Responsibilities                                    | Collaborators         |
 | --------------------------------------------------- | --------------------- |
-| Contains navigation bar                             | NavigationBarFragment |
+| Shows navigation bar                             | NavigationBarFragment |
 | Shows current fragment on screen                    | GameController        |
 |                                                     | MainController        |
 
 ## GameController
 | Responsibilities                                                     | Collaborators           |
 | -------------------------------------------------------------------- | ----------------------- |
-| Control the content to be displayed on screen in the GameController  | GameActivity            |
-|                                                                      | NavigationBarController |
+| Notify GameActivity to change the content displayed on screen  | GameActivity            |
+| | NavigationBarController |
