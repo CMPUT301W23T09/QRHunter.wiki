@@ -8,20 +8,20 @@ Used Figma to create UI mockups along with:
 - Figma Avatars Kit (https://www.figma.com/community/file/1000025660498190861) by Pixsellz (https://www.figma.com/@pixsellz)
 
 # Landing Screen
-<img width="360" alt="Landing Screen" src="https://user-images.githubusercontent.com/104605803/224820203-a7cda12b-64ad-49a3-8273-0d74e5203d87.png">
+<img width="360" alt="Landing Screen" src="https://user-images.githubusercontent.com/57468332/229399262-da079371-d0f4-4170-9c34-1bf8b9a49b4f.png">
 
 # Home Screen (Scan QR)
-<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/104605803/224820237-da93736d-e787-4091-9349-12bd8e08812a.png">
+<img width="1160" alt="Home Screen (Scan QR)" src="https://user-images.githubusercontent.com/57468332/229399269-02e4221f-b732-47b6-af1e-d90a15434845.png">
 
 # My Profile
-<img width="1570" alt="My Profile" src="https://user-images.githubusercontent.com/104605803/224820304-0bd474a0-4be4-4a95-b07a-0b1a49bae072.png">
+<img width="1570" alt="My Profile" src="https://user-images.githubusercontent.com/57468332/229399291-37fbd289-242a-4c4d-95fc-ca9d6416df0a.png">
 
 # Selected Code
-<img width="2360" alt="Selected Code" src="https://user-images.githubusercontent.com/104605803/224820335-bd137ba6-206f-4852-8a44-21edd1f2a389.png">
+<img width="1198" alt="Selected Code" src="https://user-images.githubusercontent.com/57468332/229399301-3d7648ff-1efa-403f-9a84-6242e52671e1.png">
 
 # Social
-<img width="4368" alt="Social" src="https://user-images.githubusercontent.com/104605803/224820731-709d604e-278d-473a-a114-acc38bbd3ae2.png">
+<img width="4818" alt="Social" src="https://user-images.githubusercontent.com/57468332/229399310-9a78e8fa-b474-4338-9abe-9dd4b2accd91.png">
 
 # QR Finder (Map)
-<img width="1162" alt="QR Finder (Map)" src="https://user-images.githubusercontent.com/104605803/224820437-4dde6fa0-6fbd-4de0-8d71-59560e752986.png">
+<img width="1162" alt="QR Finder (Map)" src="https://user-images.githubusercontent.com/57468332/229399317-ee145945-680f-43e2-b1b6-2c1519dc5472.png">
 
