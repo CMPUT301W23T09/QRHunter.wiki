@@ -19,7 +19,7 @@ Used Figma to create UI mockups along with:
 <img width="1198" alt="Selected Code" src="https://user-images.githubusercontent.com/57468332/229399301-3d7648ff-1efa-403f-9a84-6242e52671e1.png">
 
 # Social
-<img width="4818" alt="Social" src="https://user-images.githubusercontent.com/57468332/229399310-9a78e8fa-b474-4338-9abe-9dd4b2accd91.png">
+<img width="4818" alt="Social UI for App" src="https://user-images.githubusercontent.com/104605803/229634498-bfd80629-241e-49c5-8349-8fe45d721629.png">
 
 # QR Finder (Map)
 <img width="1162" alt="QR Finder (Map)" src="https://user-images.githubusercontent.com/57468332/229399317-ee145945-680f-43e2-b1b6-2c1519dc5472.png">
