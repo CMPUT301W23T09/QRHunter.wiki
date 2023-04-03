@@ -334,14 +334,14 @@
 
 # Landing
 
-## MainActivity
+## LandingActivity
 | Responsibilities                                                   | Collaborators  |
 | ------------------------------------------------------------------ | -------------- |
 | Shows registration page with entries for username and contact info  | MainController |
 | Notify MainController to process registration info | |
 | Displays registration error messages                               |                |
 
-## MainController
+## LandingController
 | Responsibilities                                                | Collaborators  |
 | --------------------------------------------------------------- | -------------- |
 | Navigates to GameActivity if player has already registered      | PlayerDatabase |
