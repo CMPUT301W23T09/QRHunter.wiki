@@ -47,9 +47,9 @@ Example
 - Used to generate the visual representation of the QR code
 - Source: https://www.dicebear.com
 - License: MIT
-- Art style used was 'Pixel Art Neutral'
-- Artist: Florian Körner (contact@florian-koerner.com)
-- License: CC BY
+- Art Styles Used:
+    - Bottts Neutral by Pablo Stanley (https://twitter.com/pablostanley) (License: Free for personal and commercial use)
+    - Identicon by Florian Körner (contact@florian-koerner.com) (License: CC BY)
 
 **Mockito**
 - Mocks methods and objects in unit and intent testing
