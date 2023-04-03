@@ -17,6 +17,18 @@ Example
 - Author: Diffplug (https://github.com/diffplug)
 - License: Apache 2.0
 
+**AutoImagesSlider**
+- Provides an image slider to show location images of QR codes
+- Source: https://github.com/smarteist/Android-Image-Slider
+- By: Ali Hosseini (https://github.com/smarteist)
+- License: Apache 2.0
+
+**Glide**
+- Efficient image loading library
+- Source: https://github.com/bumptech/glide
+- By: Bumptech (https://github.com/bumptech)
+- License: BSD, part MIT, Apache 2.0
+
 **Auto-format Precommit Hook**
 - Runs spotless formatting automatically before committing source code
 - Source: https://medium.com/@mmessell/apply-spotless-formatting-with-git-pre-commit-hook-1c484ea68c34
