@@ -5,7 +5,6 @@ It is recommended to open the below image in a new tab (or download and open wit
 Used Figma to create UI mockups along with:
 - Material Design Icons (https://www.figma.com/community/file/878585965681562011) by smrkv (https://www.figma.com/@smrkv)
 - Material 3 Design Kit (https://www.figma.com/community/file/1035203688168086460) by Material Design (https://www.figma.com/@materialdesign)
-- Figma Avatars Kit (https://www.figma.com/community/file/1000025660498190861) by Pixsellz (https://www.figma.com/@pixsellz)
 
 # Landing Screen
 <img width="360" alt="Landing Screen" src="https://user-images.githubusercontent.com/57468332/229399262-da079371-d0f4-4170-9c34-1bf8b9a49b4f.png">
