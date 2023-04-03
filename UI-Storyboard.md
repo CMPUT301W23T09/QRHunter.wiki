@@ -29,13 +29,13 @@ Used Figma to create storyboard diagrams along with:
 <img width="2274" alt="Viewing the Leaderboard" src="https://user-images.githubusercontent.com/104605803/229634221-e3d310aa-d490-482b-9b6b-e16bedb937b0.png">
 
 # Browsing Leaderboard QR Codes
-<img width="1793" alt="Browsing Leaderboard QR Codes" src="https://user-images.githubusercontent.com/57468332/229400026-4c6f7534-f67a-453d-99b0-8912a114d80a.png">
+<img width="1793" alt="Browsing Leaderboard QR Codes for the App" src="https://user-images.githubusercontent.com/104605803/229634980-ccdc524f-7aa7-42c8-84ec-a18e783cc47f.png">
 
 # Filtering the Leaderboard
-<img width="1797" alt="Filtering the Leaderboard" src="https://user-images.githubusercontent.com/57468332/229400086-83cf6ef1-3fbb-47bc-a617-e13593b6c565.png">
+<img width="1797" alt="Filtering the Leaderboard for the App" src="https://user-images.githubusercontent.com/104605803/229635013-c8784dc3-e68c-4354-88ee-f72e91b6bb82.png">
 
 # Searching and Viewing Other Player Profiles
-<img width="3282" alt="Searching and Viewing Other Player Profiles" src="https://user-images.githubusercontent.com/57468332/229400101-e3fa7b2b-5fe7-4984-ad80-d0e7a47edd83.png">
+<img width="3282" alt="Searching and Viewing Other Player Profiles for the App" src="https://user-images.githubusercontent.com/104605803/229635078-e0f7daa9-df02-48f9-89ed-0a3d05b31f4a.png">
 
 # Searching for Nearby QR Codes
 <img width="2354" alt="Searching for Nearby QR Codes" src="https://user-images.githubusercontent.com/57468332/229400117-5e131bee-7fb3-44a9-a4d5-8043afe600b0.png">
