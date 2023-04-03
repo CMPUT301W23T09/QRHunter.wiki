@@ -33,7 +33,7 @@
 | Displays the amount of points the profile's player has and their ranking            | PlayerEditAccountFragment   |
 | Displays the worth of the top QR code the profile's player and it's ranking         | QRCodeFragment              |
 | Contains the QRCodeListFragment to display the QR codes of the player               | QRCodeListFragment          |
-| Allow user to switch to PlayerEditAccountFragment                                   | PlayerSearchFragment |
+| Allow user to switch to PlayerEditAccountFragment                                   | PlayerSearchResultFragment |
 | | PlayerSearchController |
 
 ## PlayerProfileController
@@ -154,7 +154,7 @@
 | Displays filter options for leaderboards | LeaderboardController |
 | Notify LeaderboardController to filter leaderboards by filter options |  |
 
-## PlayerSearchFragment
+## PlayerSearchResultFragment
 | Responsibilities | Collaborators |
 | -------------- | -------- |
 | Receives search results of player search from PlayerSearchController | PlayerSearchController |
@@ -163,10 +163,10 @@
 ## PlayerSearchController
 | Responsabilities | Collaborators |
 | ---------------- | ---------- |
-| Handles navigating between PlayerSearchFragment and LeaderboardFragment | PlayerSearchFragment |
+| Handles navigating between PlayerSearchResultFragment and LeaderboardFragment | PlayerSearchResultFragment |
 | Receives the player search query from LeaderboardFragment | LeaderboardFragment |
 | Searches for players that match the query | GameController |
-| Notify PlayerSearchFragment to display search results | PlayerProfileFragment |
+| Notify PlayerSearchResultFragment to display search results | PlayerProfileFragment |
 | Notifies GameController to show the corresponding player's ProfileFragment when a search result is clicked | |
 
 ## SearchQueryEntry
@@ -180,7 +180,7 @@
 | Responsibilities | Collaborators |
 | -------------- | -------- |
 | Stores a list of SearchQueryEntry | SearchQueryEntry |
-| | PlayerSearchFragment |
+| | PlayerSearchResultFragment |
 
 # Comment
 
