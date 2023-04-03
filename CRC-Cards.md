@@ -8,7 +8,6 @@
 | Retrieve player data from the database               | PlayerProfileController       |
 | Updates player data in the database                  | PlayerEditAccountFragment     |
 | Deletes player data in the database                  | PlayerEditAccountController   |
-|                                                      | PlayerSearchResultsController |
 |                                                      | GameController                |
 
 ## Player
@@ -34,7 +33,8 @@
 | Displays the amount of points the profile's player has and their ranking            | PlayerEditAccountFragment   |
 | Displays the worth of the top QR code the profile's player and it's ranking         | QRCodeFragment              |
 | Contains the QRCodeListFragment to display the QR codes of the player               | QRCodeListFragment          |
-| Allow user to switch to PlayerEditAccountFragment                                   | PlayerSearchResultsFragment |
+| Allow user to switch to PlayerEditAccountFragment                                   | PlayerSearchFragment |
+| | PlayerSearchController |
 
 ## PlayerProfileController
 | Responsibilities                                             | Collaborators         |
@@ -55,27 +55,6 @@
 | ---------------------------------------------------- | -------------------------- |
 | Allows the player to edit their contact information  | PlayerDatabase             |
 |                                                      | PlayerEditAccountFragment |
-
-## PlayerSearchResultsFragment
-| Responsibilities                                                           | Collaborators                 |
-| -------------------------------------------------------------------------- | ----------------------------- |
-| Allows searching of players                                                | PlayerProfileFragment         |
-| Displays search results matching the searched username                     | PlayerSearchFragment          |
-| Allows users to select a player search item and navigate to their profile  | PlayerSearchResultsController |
-
-## PlayerSearchFragment
-| Responsibilities                                                  | Collaborators                 |
-| ----------------------------------------------------------------- | ----------------------------- |
-| Search bar to recieve user input on a player name to be searched  | PlayerSearchResultsFragment   |
-| Allows user to change activity to PlayerSearchResultsFragment     | PlayerSearchResultsController |
-|                                                                   | LeaderboardFragment           |
-
-## PlayerSearchResultsController
-| Responsibilities                                                    | Collaborators               |
-| ------------------------------------------------------------------- | --------------------------- |
-| Searches for matching players from PlayerDatabase given a username  | PlayerDatabase              |
-|                                                                     | PlayerSearchResultsFragment |
-|                                                                     | PlayerSearchFragment        |
 
 # QRCode
 
@@ -143,12 +122,10 @@
 ## LeaderboardFragment
 | Responsibilities                                                          | Collaborators           |
 | ------------------------------------------------------------------------- | ----------------------- |
-| Allows user to select which ranking they want to see                      | PlayerSearchFragment    |
+| Allows user to select which ranking they want to see                      | PlayerSearchController   |
 | Displays top players of the ranking                                       | LeaderboardController   |
 | Displays estimate of user’s rank in each ranking using the Leaderboard     | QRLeaderboard           |
 | Displays a search bar for searching for players   | PlayerLeaderboard       |
-| | PlayerSearchController |
-| Displays a 
 *ranking refers to highest total points, number of QR codes scanned, or top-scoring QR code
 
 ## Leaderboard
@@ -181,24 +158,25 @@
 | Responsibilities | Collaborators |
 | -------------- | -------- |
 | Receives search results of player search from PlayerSearchController | PlayerSearchController |
-| Displays search results of player search | SearchQueryEntryController |
+| Displays search results of player search | SearchQueryEntryList |
 
 ## PlayerSearchController
 | Responsabilities | Collaborators |
 | ---------------- | ---------- |
 | Handles navigating between PlayerSearchFragment and LeaderboardFragment | PlayerSearchFragment |
 | Receives the player search query from LeaderboardFragment | LeaderboardFragment |
-| Searches for players that match the query | |
-| Notify PlayerSearchFragment to display search results | |
+| Searches for players that match the query | GameController |
+| Notify PlayerSearchFragment to display search results | PlayerProfileFragment |
+| Notifies GameController to show the corresponding player's ProfileFragment when a search result is clicked | |
 
 ## SearchQueryEntry
 | Responsibilities | Collaborators |
 | -------------- | -------- |
 | Stores the player that corresponds to the entry | Player |
-| Stores the name of the player | SearchQueryEntryController |
+| Stores the name of the player | SearchQueryEntryList |
 | Stores the device ID of the player | |
 
-## SearchQueryEntryController
+## SearchQueryEntryList
 | Responsibilities | Collaborators |
 | -------------- | -------- |
 | Stores a list of SearchQueryEntry | SearchQueryEntry |
@@ -363,6 +341,7 @@
 | -------------------------------------------------------------------- | ----------------------- |
 | Notify GameActivity to change the content displayed on screen  | GameActivity            |
 | | NavigationBarController |
+| | PlayerSearchController |
 
 ## VisualFetcher
 | Responsibilities                                                     | Collaborators           |
