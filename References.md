@@ -40,6 +40,8 @@ Example
 - Source: https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient
 - Source: https://developers.google.com/maps/documentation/places/android-sdk/config
 - Source: https://developers.google.com/maps/documentation/places/android-sdk/current-place-tutorial
+- Source: https://developers.google.com/maps/documentation/android-sdk/marker
+- Source: https://developer.android.com/training/location/request-updates
 - Author: Google
 - License: Apache 2.0
 
